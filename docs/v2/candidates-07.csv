@@ -1,0 +1,32 @@
+﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
+07-01,keep,国民安全の日,国民安全の日,その他,閣議了解で定められカレンダーにも載る定番の安全啓発日,内閣府,https://www.cao.go.jp/others/soumu/kokuminanzen/kokuminanzen.html,官公庁,,童謡の日,https://douyou.jp/,,
+07-02,replace,日本のユネスコ正式加盟,たわしの日,暮らし・趣味,亀の子束子の特許取得日(1915年)で日本記念日協会認定・知名度が高い,亀の子束子西尾商店,https://www.kamenoko-tawashi.co.jp/,制定団体,日々の道具を手入れして気持ちよく使い続ける,日本のユネスコ正式加盟,https://www.archives.go.jp/ayumi/kobetsu/s26_1951_02.html,,
+07-03,replace,渡良瀬遊水地のラムサール条約登録,ソフトクリームの日,食べ物,1951年の日本初販売にちなむ日本ソフトクリーム協議会制定の夏の定番日,日本ソフトクリーム協議会,https://www.softcream.org/,制定団体,暑い時期の合間に一息入れて集中力を保つ,渡良瀬遊水地のラムサール条約登録,https://www.city.oyama.tochigi.jp/kankou-bunka/miryoku/watarase/page001345.html,,
+07-04,replace,マーズ・パスファインダー火星着陸,梨の日,食べ物,7(な)4(し)の語呂合わせで日本記念日協会認定・親しみやすい,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,旬のものを楽しみ季節の変化に目を向ける,マーズ・パスファインダー火星着陸,https://science.nasa.gov/solar-system/mars-pathfinder-lands-on-mars/,,
+07-05,replace,農林水産省への改称,江戸切子の日,暮らし・趣味,伝統文様「魚子(ななこ)」の語呂合わせで江戸切子協同組合制定・涼やかな話題,江戸切子協同組合,https://www.edokiriko.or.jp/,制定団体,細かな仕上げまで丁寧に向き合い質を高める,農林水産省への改称,https://www.jfa.maff.go.jp/niigata/org/history/index.html,,
+07-06,replace,公認会計士の日,サラダ記念日,暮らし・趣味,俵万智の歌集で広く親しまれ会話のきっかけになりやすい,河出書房新社,https://www.kawade.co.jp/np/isbn/9784309024882/,制定団体,相手の良いところを短い言葉で素直に伝える,公認会計士の日,https://n-kyusyu.jicpa.or.jp/topics/2025/008445.html,,
+07-07,replace,川の日,七夕,祝日・年中行事,五節句の一つで全国的に最も知られる年中行事,農林水産省,https://www.maff.go.jp/j/keikaku/syokubunka/culture/index.html,官公庁,今年後半に叶えたい目標を一つ書き出してみる,川の日,https://www.mlit.go.jp/river/kasen/campaign/kawa/kawanohi/index.html,そうめんの日,https://www.kanmen.com/
+07-08,replace,なはの日,質屋の日,語呂合わせ,7(しち)8(や)の語呂合わせで全国質屋組合連合会が制定した定番日,全国質屋組合連合会,https://www.zenshichi.gr.jp/,制定団体,持ち物や資料の価値を見直して整理を進める,中国茶の日,https://chinatea.org/,なはの日,https://www.city.naha.okinawa.jp/admin/kaikaku/1004084/1004085.html
+07-09,replace,世界ミソフォニア啓発デー,ジェットコースターの日,暮らし・趣味,1955年の後楽園ゆうえんち開園にちなみ東京ドーム制定・記念日協会認定,東京ドーム,https://www.tokyo-dome.co.jp/,制定団体,忙しい波が来ても落ち着いて段取りを守る,世界ミソフォニア啓発デー,https://www.misophoniaday.com/,,
+07-10,replace,国土建設記念日,納豆の日,食べ物,7(なっ)10(とう)の語呂合わせで全国納豆協同組合連合会制定・知名度抜群,全国納豆協同組合連合会,https://natto.or.jp/,制定団体,粘り強く続けてきた習慣を今日も一つ積み重ねる,ウルトラマンの日,https://m-78.jp/,国土建設記念日,https://www.mlit.go.jp/page/kanbo01_hy_009745.html
+07-11,replace,真珠記念日,ラーメンの日,食べ物,7をレンゲ・11を箸に見立てた由来が楽しく日本ラーメン協会制定・記念日協会認定,日本ラーメン協会,https://ramen-kyokai.jp/activity/ramen_day/,制定団体,基本の工程を大事にしていつもの味を安定させる,真珠記念日,https://www.city.toba.mie.jp/material/files/group/70/04mikimotokoukitisinjyu.pdf,,
+07-12,keep,人間ドックの日,人間ドックの日,暮らし・趣味,国内初の実施日にちなむ学会制定日で健康意識に身近,日本人間ドック・予防医療学会,https://www.ningen-dock.jp/0712dock/,制定団体,,,,,
+07-13,keep,日本標準時制定記念日,日本標準時制定記念日,できごと,東経135度制定の分かりやすい歴史トピックで公文書館の一次資料あり,国立公文書館,https://www.archives.go.jp/naj_news/10/anohi.html,官公庁,,,,,
+07-14,keep,ひまわりの日,ひまわりの日,できごと,花ではなく気象衛星ひまわり1号打上げに由来する有名な「へえ」の日,古殿町広報,https://www.town.furudono.fukushima.jp/file/1409/No.455.pdf,官公庁,,,,,
+07-15,replace,大阪港開港,ファミコンの日,暮らし・趣味,1983年のファミリーコンピュータ発売日で幅広い世代に知名度が高い,任天堂,https://www.nintendo.com/jp/,制定団体,遊び心のある発想も取り入れて工夫を広げる,マンゴーの日,https://www.ja-okinawa.or.jp/,大阪港開港,https://www.city.osaka.lg.jp/minato/page/0000654863.html
+07-16,replace,国土交通の日,虹の日,季節,7(なな)16(いろ)の語呂合わせで梅雨明けの季節に合い日本記念日協会認定,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,雨上がりのように気持ちを切り替えて進める,駅弁記念日,http://www.ekiben.or.jp/,国土交通の日,https://www.mlit.go.jp/kisha/kisha02/00/000702_.html
+07-17,replace,江戸を東京と称する詔書,世界絵文字デー,暮らし・趣味,カレンダー絵文字の7月17日にちなむ話題性・知名度の高い日,World Emoji Day,https://worldemojiday.com/,制定団体,短いやり取りこそ伝わりやすい表現を心がける,理学療法の日,https://www.japanpt.or.jp/rigakuryohonohi/,江戸を東京と称する詔書,https://www.soumu.metro.tokyo.lg.jp/01soumu-archives/04tenji_kouen/04tenji_kako/0402lobby05
+07-18,keep,ネルソン・マンデラ・デー,ネルソン・マンデラ・デー,その他,国連の国際デーとして知名度があり他に強い一次情報確認済み候補がないため維持,UNESCO,https://www.unesco.org/en/days/nelson-mandela,国連,,,,,
+07-19,replace,日本初の女性大臣誕生,やまなし桃の日,食べ物,1月1日から200日目(百=もも)と出荷最盛期に由来し日本記念日協会認定,山梨県果樹園芸会,https://fruits.jp/~yk-engei/,制定団体,旬の恵みに感謝しつつ夏の体調管理を整える,日本初の女性大臣誕生,https://w-archive.nwec.go.jp/contents/nwec/chronological.html,サイボーグ009の日,https://www.kinenbi.gr.jp/
+07-20,keep,月面着陸の日,月面着陸の日,できごと,アポロ11号の月面着陸は世界的に知名度が高く話題性がある,NASA,https://www.nasa.gov/mission/apollo-11/,官公庁,,ハンバーガーの日,https://www.mcdonalds.co.jp/company/history/,,
+07-21,replace,南極で世界最低気温を記録,自然公園の日,季節,自然公園法施行に由来する環境省の公式記念日で夏休み時期に合う,環境省,https://www.env.go.jp/park/,官公庁,身近な自然や景色に目を向け心をリフレッシュする,日本三景の日,https://www.kinenbi.gr.jp/,南極で世界最低気温を記録,https://wmo.int/sites/default/files/2023-11/Table_Records_6Nov2023.pdf
+07-22,replace,世界脳デー,ナッツの日,食べ物,7(ナッ)22(ツ)の語呂合わせで日本ナッツ協会が制定した知名度のある日,日本ナッツ協会,http://www.jna-nut.org/,制定団体,小さな積み重ねを力にして午後の作業を進める,ONE PIECEの日,https://onepiece-day.com/,世界脳デー,https://wfneurology.org/wbd-17-july-2014-press-release-en
+07-23,keep,文月ふみの日,文月ふみの日,暮らし・趣味,郵政省制定の親しみある記念日で7月の季節感にも合う,日本郵政,https://www.japanpost.jp/group/about/milestone/150th/stamp/,官公庁,,,,,
+07-24,keep,国際セルフケアデー,国際セルフケアデー,暮らし・趣味,週7日・24時間の由来が分かりやすく一般にも身近な健康テーマ,カナダ保健省,https://www.canada.ca/en/health-canada/news/2019/07/message-from-the-minister-of-health-international-self-care-day--july-24-2019.html,官公庁,,,,,
+07-25,replace,世界溺水防止デー,かき氷の日,食べ物,7(な)2(つ)5(ごおり)と最高気温記録日に由来する日本かき氷協会制定の夏の定番,日本かき氷協会,http://kakigoori.or.jp/,制定団体,暑さが厳しい日はこまめに休み無理をしない,世界溺水防止デー,https://www.who.int/campaigns/world-drowning-prevention-day,,
+07-26,keep,マングローブ生態系保全のための国際デー,マングローブ生態系保全のための国際デー,季節,幽霊の日・夏風呂の日・日光の日とも一次情報未確認のため現行のUNESCO国際デーを維持,UNESCO,https://www.unesco.org/en/days/mangrove-ecosystem-conservation,国連,,,,,
+07-27,replace,世界頭頸部がんデー,スイカの日,食べ物,縞模様を綱に見立てた「夏の綱(7・2・7)」の語呂合わせで夏の定番記念日,スイカ倶楽部,https://suika-club.com/,制定団体,水分と塩分をこまめに取り暑さを乗り切る,世界頭頸部がんデー,https://ifhnos.net/whncd/Index/Frequently_Asked_Questions_IFHNOS_and_WHNCD,,
+07-28,replace,世界肝炎デー,なにわの日,語呂合わせ,7(な)2(に)8(わ)の語呂合わせで大阪市浪速区が公式制定(菜っ葉の日は一次情報未確認),大阪市浪速区,https://www.city.osaka.lg.jp/naniwa/page/0000018596.html,官公庁,身近な地域の良さを見つけて会話の種にする,世界肝炎デー,https://www.who.int/campaigns/world-hepatitis-day,,
+07-29,replace,アマチュア無線の日,福神漬の日,食べ物,七福神にちなむ7(しち)29(ふく)の語呂合わせで新進制定・日本記念日協会認定,新進,https://www.shin-shin.co.jp/,制定団体,脇役の細かな支えにも目を向けて感謝する,アマチュア無線の日,https://www.jarl.org/Japanese/2_Joho/News2026/2026_news-7.htm,,
+07-30,replace,人身取引反対世界デー,梅干の日,食べ物,難が去る(7・3・0)の語呂合わせで東農園制定・日本記念日協会認定,東農園,https://www.godaiume.co.jp/,制定団体,小さな備えを習慣にして困りごとを遠ざける,人身取引反対世界デー,https://indonesia.un.org/en/312449-united-nations-indonesia-events-and-international-days-2026,,
+07-31,replace,土地家屋調査士の日,ビーチの日,季節,7(な)3(み)1(いい)の語呂合わせで日本ビーチ文化振興協会制定・真夏に合う,日本ビーチ文化振興協会,https://jbeach.jp/731-2/,制定団体,月末の区切りに気持ちを整えて翌月へつなぐ,土地家屋調査士の日,https://www.chosashi.or.jp/association/disclosure/statement/20250728statement/,,

@@ -1,0 +1,30 @@
+﻿﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
+02-01,keep,テレビ放送記念日,テレビ放送記念日,できごと,NHK東京本放送開始の日として広く知られ話のタネになる,国立公文書館,https://www.archives.go.jp/ayumi/kobetsu/s28_1953_01.html,官公庁,,ニオイの日,,京都市電開業の日,
+02-02,replace,世界湿地の日,夫婦の日,語呂合わせ,「2(ふう)2(ふ)」の語呂で日本記念日協会認定、一般になじみ深い,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,身近な相手の立場を思いやって声をかける,ツインテールの日,https://www.kinenbi.gr.jp/,世界湿地の日,https://www.worldwetlandsday.org/about
+02-03,replace,米国憲法修正第16条批准,大豆の日,食べ物,節分の豆まきの時期に重なり親しみやすい（節分は年変動のためG3対象外）,ニチモウバイオティックス,https://nichimobiotics.co.jp/,制定団体,小さな積み重ねを毎日の習慣にして続ける,絵手紙の日,https://etegami.or.jp/,乳酸菌の日,https://www.kagome.co.jp/
+02-04,keep,立春,立春,季節,二十四節気の代表で暦の上の春の始まりとして最上位の知名度,国立天文台 暦要項,https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html,官公庁,,ぷよの日,,世界対がんデー,
+02-05,replace,気象関係者の日,笑顔の日,語呂合わせ,米国中心の記念日より「ニ(2)コ(5)ニコ」の笑顔の日が親しみやすい,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,明るい表情と挨拶で職場の空気を和らげる,プロ野球の日,https://npb.jp/,ふたごの日,
+02-06,replace,サーミ国民の日,海苔の日,食べ物,海外の記念日より大宝律令に由来する全国海苔漁連の海苔の日が広く知られる,全国海苔貝類漁業協同組合連合会,https://www.zennori.or.jp/,制定団体,古い記録や歴史から今の仕事のヒントを得る,風呂の日,,抹茶の日,
+02-07,keep,長野の日（オリンピックメモリアルデー）,長野の日（オリンピックメモリアルデー）,季節,1998年長野五輪開会式の記憶と冬の季節感があり安全で親しみやすい,長野県,https://www.pref.nagano.lg.jp/rinsei/documents/kaigisiryo1.pdf,官公庁,,フナの日,,ふるさとの日（福井県）,
+02-08,keep,郵便マークの日,郵便マークの日,できごと,〒マークの由来が「へえ」となり日常の郵便にも身近,墨田区広報紙,https://www.city.sumida.lg.jp/kuseijoho/kouhoukatudou/kouhoukatudou02/kuhoukako/2015.files/150201all.pdf,官公庁,,針供養,,つばきの日,
+02-09,replace,日本初のプロ野球試合,服の日,語呂合わせ,「2(ふ)9(く)」の語呂で広く知られファッションや装いの話題として親しみやすい,日本ファッション教育振興協会,https://www.fashion-edu.jp/,制定団体,身だしなみを整えて気持ちよく仕事を始める,ふくの日（ふぐの日）,http://fuku.com/,日本初のプロ野球試合,https://npb.jp/news/detail/20230526_02.html
+02-10,replace,海の安全祈念日,ニットの日,語呂合わせ,「ニ(2)ット(10)」の語呂で冬にぴったり、業界連合会制定で広く知られる,日本ニット工業組合連合会（JBKS）,https://www.jbks.jp/,制定団体,丁寧な手仕事のように一つずつ着実に仕上げる,ふとんの日,https://www.japan-futon.or.jp/,海の安全祈念日,https://www.kyoto-be.ne.jp/kaiyou-hs/cms/?p=14471
+02-11,replace,科学における女性と女児の国際デー,建国記念の日,祝日・年中行事,国民の祝日でありカレンダー上で最上位の知名度（配慮が必要なら次点へ）,内閣府「国民の祝日について」,https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html,法令,歴史や先人の歩みに学び今日の仕事に活かす,科学における女性と女児の国際デー,https://www.unesco.org/en/days/women-girls-science?hub=66582,わんこそば記念日,
+02-12,keep,ダーウィンの誕生日,ダーウィンの誕生日,できごと,進化論のダーウィンは知名度が高く1月22日カレーの日との重複も避けられる,Darwin Online,https://darwin-online.org.uk/timeline.html,制定団体,,レトルトカレーの日,https://www.otsukafoods.co.jp/,ペニシリンの日,
+02-13,replace,世界ラジオの日,苗字制定記念日,できごと,明治8年の太政官布告で全国民が苗字を名乗った「へえ」の大きい記念日,国立公文書館「あの日の公文書」,https://www.archives.go.jp/naj_news/11/anohi.html,官公庁,相手の名前を正確に覚え丁寧に呼びかける,世界ラジオの日,https://www.unesco.org/en/days/world-radio?hub=66765,地方公務員法施行記念日,
+02-14,replace,国際本贈りの日,バレンタインデー,祝日・年中行事,2月を代表する国民的行事として圧倒的な知名度と季節感がある,日本チョコレート・ココア協会,https://www.chocolate-cocoa.com/dictionary/history/valentine/index.html,制定団体,日頃お世話になる人へ感謝の気持ちを伝える,煮干しの日,,国際本贈りの日,https://giveabook.org.uk/2021/02/05/international-book-giving-day-2/
+02-15,replace,小児がん国際デー,世界カバの日,その他,動物園のイベント等で親しまれ一般にも興味を引きやすい国際記念日,天王寺動物園,https://www.tennojizoo.jp/,制定団体,水辺の生き物のように落ち着いて周囲を見る,春一番名付けの日,,小児がん国際デー,https://www.iccd.care/about
+02-16,keep,天気図記念日,天気図記念日,季節,日本初の天気図作成の日として知られ日々の暮らしとも結びつく,国土交通省,https://www.mlit.go.jp/page/kanbo01_hy_010716.html,官公庁,,寒天の日,,似合う色の日,
+02-17,keep,天使のささやきの日,天使のささやきの日,季節,ダイヤモンドダストにまつわる冬の美しい記念日で話のタネになる,幌加内町,https://www.town.horokanai.hokkaido.jp/shiru/town_no1,官公庁,,ガチャの日,https://www.penny.co.jp/,千切り大根の日,
+02-18,keep,冥王星の日,冥王星の日,できごと,太陽系の天体発見として一般の知名度が高くロマンがある,国立科学博物館,https://www.kahaku.go.jp/exhibitions/vm/resource/tenmon/space/pluto/pluto01.html,官公庁,,エアメールの日,,方言の日,
+02-19,keep,天地の日,天地の日,できごと,コペルニクスの地動説にちなみ常識を見直す話のタネとして面白い,浅口市図書館だより,https://www.city.asakuchi.lg.jp/uploaded/attachment/9688.pdf,官公庁,,プロレスの日,,チョコミントの日,
+02-20,keep,旅券の日,旅券の日,暮らし・趣味,外務省公式の記念日でパスポートの語源・歴史が親しみやすい,外務省,https://www.mofa.go.jp/mofaj/toko/passport/0220/,官公庁,,アレルギーの日,,歌舞伎の日,
+02-21,keep,国際母語デー,国際母語デー,その他,ユネスコ制定の国際デーで言葉の大切さを考えるテーマが親しみやすい,UNESCO,https://www.unesco.org/en/days/mother-language,国連,,漱石の日,,日刊新聞創刊の日,
+02-22,replace,世界友情の日,猫の日,語呂合わせ,「ニャン(2)ニャン(2)ニャン(2)」で年間屈指の知名度を誇る定番記念日,一般社団法人ペットフード協会,https://petfood.or.jp/,制定団体,肩の力を抜いてしなやかに一日を乗り切る,おでんの日,,忍者の日,
+02-23,replace,税理士記念日,天皇誕生日,祝日・年中行事,国民の祝日であり最上位の知名度（配慮が必要なら次点の富士山の日が有力）,内閣府「国民の祝日について」,https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html,法令,休日の静かな時間で心と予定を整えておく,富士山の日,https://www.pref.shizuoka.jp/kankosports/kanko/fujisan/1002778.html,税理士記念日,https://www.nichizeiren.or.jp/cpta/system/history_memorial/
+02-24,replace,スウェーデン系フィンランド人の日,ブルボン・プチの日,食べ物,海外の記念日より身近で日本記念日協会認定済み（24日の毎月記念日）,株式会社ブルボン,https://www.bourbon.co.jp/,制定団体,短い休憩で気分を切り替えて集中を保つ,月光仮面登場の日,,クロスカントリーの日,
+02-25,keep,箱根用水完成の日,箱根用水完成の日,水道,水道・用水の歴史に関わる日でありv2方針で残す対象,裾野市,https://www.city.susono.shizuoka.jp/kanko/6/1/19960.html,官公庁,,夕刊紙の日,,親に感謝の気持ちを伝える日,
+02-26,replace,カタール環境デー,シュウマイの日,食べ物,海外の記念日より「つ(2)つ(2)む(6)」のシュウマイの日が親しみやすい,日本シュウマイ協会,https://syumai.life/,制定団体,相手を包み込むような丁寧な応対を心がける,脱出の日,,カタール環境デー,https://scoutsqatar.edu.gov.qa/en/Events/Details/33
+02-27,keep,国際ホッキョクグマの日,国際ホッキョクグマの日,季節,冬の動物保護の話題として動物園でも親しまれる（ポケモンデーは挿絵制約を考慮し次点）,Polar Bears International,https://polarbearsinternational.org/news-media/events/international-polar-bear-day/,制定団体,,Pokémon Day（ポケモンデー）,https://www.kinenbi.gr.jp/,新選組の日,
+02-28,replace,インド国民科学の日,ビスケットの日,食べ物,海外の記念日より史実と「二度焼く」語呂を備えたビスケットの日が広く知られる,全国ビスケット協会,https://www.biscuit.or.jp/,制定団体,二度確認する習慣でうっかりミスを防ぐ,織部の日,,インド国民科学の日,https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=151846&lang=2&reg=48
+02-29,keep,うるう日（閏日）,うるう日（閏日）,祝日・年中行事,4年に1度の暦の節目として圧倒的な知名度と話題性がある,国立天文台 暦計算室,https://eco.mtk.nao.ac.jp/koyomi/topics/html/topics1990.html,官公庁,,ニンニクの日,,富士急の日,

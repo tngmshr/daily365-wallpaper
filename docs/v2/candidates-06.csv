@@ -1,0 +1,31 @@
+﻿﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
+06-01,keep,水道週間,水道週間,水道,水道に関わる代表的な行事でありv2方針で必ず残す対象,国土交通省,https://www.mlit.go.jp/mizukokudo/watersupply/stf_seisakunitsuite_bunya_0000087512_00005.html,官公庁,,牛乳の日,,衣替え,
+06-02,keep,開港記念日（横浜）,開港記念日（横浜）,できごと,横浜開港の歴史的節目として全国的にもよく知られる,横浜市,https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/bunka/kaikoushikiten08.html,官公庁,,ローズの日,,裏切りの日,
+06-03,keep,世界自転車デー,世界自転車デー,暮らし・趣味,国連総会制定の国際デーで自転車という身近なテーマが親しみやすい,国連広報センター（総会決議72/272）,https://www.unic.or.jp/files/a_res_72_272.pdf,国連,,測量の日,,雲仙普賢岳祈りの日,
+06-04,keep,歯と口の健康週間,歯と口の健康週間,その他,「6(む)4(し)」の虫歯予防デーから続く定番の週間で知名度が高い,日本歯科医師会,https://www.jda.or.jp/enlightenment/poster/index.html,制定団体,,虫の日,,蒸しパンの日,
+06-05,keep,世界環境デー,世界環境デー,季節,国連制定・国内の環境の日として広く知られ初夏の季節にも合う,UNESCO（国連）,https://www.unesco.org/en/days/environment?hub=180536,国連,,落語の日,,ロゴマークの日,
+06-06,replace,ロシア語デー,楽器の日,暮らし・趣味,外国語の国際デーより「6歳の6月6日に稽古を始めると上達する」由来が親しみやすい,一般社団法人全国楽器協会,https://www.zengakkyo.com/,制定団体,新しい学びや挑戦を今日から小さく始める,梅の日,https://www.tanabe-ume.jp/,かえるの日,
+06-07,keep,世界食品安全の日,世界食品安全の日,食べ物,梅雨の食中毒シーズンに重なり暮らしの安心に結びつく国際デー,国連食糧農業機関（FAO）,https://www.fao.org/americas/events/event-detail/world-food-safety-day.-from-burden-to-solutions--safe-food-for-all/en,国連,,緑内障を考える日,,母親大会記念日,
+06-08,keep,世界海洋デー,世界海洋デー,季節,国連・UNESCO制定で海の環境に目を向ける広く知られた国際デー,UNESCO（国連）,https://www.unesco.org/en/days/oceans?hub=66813,国連,,学校の安全確保・安全管理の日,,ヴァイキングの日,
+06-09,replace,世界認定デー,ロックの日,語呂合わせ,業務的で知名度の低い国際デーより「ロ(6)ック(9)」の語呂が広く知られる,日本ロックセキュリティ協同組合,https://www.jalose.org/,制定団体,戸締まりや情報管理の安全を一つ確かめる,たまごの日,,世界認定デー,https://global-aci.org/en/wad2026/
+06-10,replace,谷津干潟の日,時の記念日,できごと,水時計の故事に由来し学校でも習う国民的な記念日（水との縁もある）,一般社団法人日本時計協会,https://www.jcwa.or.jp/,制定団体,時間の使い方を見直し余裕ある段取りを組む,谷津干潟の日,https://www.city.narashino.lg.jp/soshiki/citypromotion/gyomu/mayor/kishakaiken/h25/20130528kishakaiken.html,路面電車の日,
+06-11,keep,国際遊びの日,国際遊びの日,暮らし・趣味,傘の日は制定団体URL未確認のため親しみやすい国連の国際遊びの日を維持,UNICEF（国連）,https://www.unicef.org/parenting/day-of-play,国連,,傘の日,,国立銀行設立の日,
+06-12,keep,エスペラントの日,エスペラントの日,暮らし・趣味,日本での協会発足に由来し言葉の交流という親しみやすいテーマ,一般財団法人日本エスペラント協会,https://www.jei.or.jp/20180612_esperanto-no-hi/,制定団体,,恋人の日,,日記の日,
+06-13,keep,はやぶさの日,はやぶさの日,できごと,小惑星探査機はやぶさ地球帰還の感動的な記憶として知名度が高い,相模原市,https://www.city.sagamihara.kanagawa.jp/kankou/1026674/hayabusa2/1026414.html,官公庁,,いいみょうがの日,,鉄人の日,
+06-14,keep,世界献血者デー,世界献血者デー,その他,ABO式血液型発見者の誕生日にちなむWHOの有名な国際デー,世界保健機関（WHO）,https://www.who.int/westernpacific/newsroom/events/world-blood-donor-day,国連,,五輪旗制定記念日,,手羽先記念日,
+06-15,replace,県民の日（千葉県）,生姜の日,食べ物,特定の県に限らず全国で親しまれる食材の記念日で永谷園が制定・登録済み,株式会社永谷園,https://www.nagatanien.co.jp/,制定団体,梅雨時の体調変化に気をつけ体を整える,信用金庫の日,https://www.shinkin.org/,県民の日（千葉県）,https://www.pref.chiba.lg.jp/kkbunka/kenminnohi/
+06-16,replace,国際家族送金デー,和菓子の日,食べ物,硬い国際デーより平安時代の嘉祥の儀に由来する和菓子の日が広く知られ季節感もある,全国和菓子協会,https://www.wagashi.or.jp/wagashinohi/,制定団体,季節の移ろいを楽しみながら一息入れる,麦とろの日,,無重力の日,
+06-17,keep,砂漠化と干ばつを考える日,砂漠化と干ばつを考える日,水道,水と土地の保全に関わる国連の国際デーであり水分野ともつながる,環境庁（環境省）,https://www.env.go.jp/press/2322.html,官公庁,,おまわりさんの日,,薩摩の日,
+06-18,replace,持続可能な食文化の日,おにぎりの日,食べ物,日本最古のおにぎりの化石出土に由来し「へえ」があり日本記念日協会認定済み,中能登町,https://www.town.nakanoto.ishikawa.jp/,官公庁,手早く整えた準備が忙しい一日を支えてくれる,考古学出発の日,,持続可能な食文化の日,https://www.fao.org/sustainable-gastronomy-day/en
+06-19,replace,世界鎌状赤血球症デー,朗読の日,語呂合わせ,知名度の低い医療デーより「ろ(6)うど(1)く(9)」の語呂で親しみやすい文化の日,NPO法人日本朗読文化協会,https://rodoku.org/,制定団体,大切な文章は声に出して読みやすさを確かめる,ベースボール記念日,,ロマンスの日,
+06-20,keep,世界難民の日,世界難民の日,その他,国連総会制定で毎年ニュースで広く取り上げられる知名度の高い国際デー,国連総会決議55/76,https://digitallibrary.un.org/record/428904/files/A_RES_55_76-EN.pdf,国連,,ペパーミントデー,,健康住宅の日,
+06-21,keep,夏至,夏至,季節,二十四節気の代表で昼が最も長い日として最上位の知名度,国立天文台 暦要項,https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html,官公庁,,国際ヨガの日,,スナックの日,
+06-22,replace,名誉回復・追悼の日,ボウリングの日,暮らし・趣味,1861年長崎に日本初のボウリング場が開設された史実で「へえ」があり親しみやすい,公益社団法人日本ボウリング場協会,https://bowling.or.jp/,制定団体,狙いを定めて一つずつ確実にピンを倒す,かにの日,,名誉回復・追悼の日,https://www.mhlw.go.jp/content/10901000/000907945.pdf
+06-23,replace,国連パブリック・サービス・デー,オリンピック・デー,暮らし・趣味,業務的な国際デーより1894年IOC設立のオリンピック・デーが圧倒的に知名度が高い,公益財団法人日本オリンピック委員会（JOC）,https://www.joc.or.jp/,制定団体,公正な姿勢で仲間と切磋琢磨して取り組む,国連パブリック・サービス・デー,https://www.gov.pl/web/sluzbacywilna/23-czerwca--dzien-sluzby-publicznej,沖縄慰霊の日,
+06-24,replace,外交における女性の国際デー,UFOキャッチャーの日,暮らし・趣味,UFOの日にちなみセガが制定・日本記念日協会認定、世代を問わず親しみやすい,セガプラザ（セガ フェイブ）,https://segaplaza.jp/special/ufo/40th/,制定団体,狙いどころを見極めて慎重に一手を選ぶ,UFOの日,,ドレミの日,
+06-25,keep,住宅デー,住宅デー,暮らし・趣味,ガウディの誕生日にちなみ全建総連が制定、住まいを考える身近な日,全国建設労働組合総連合（全建総連）,https://www.zenkensoren.org/news_page/day/,制定団体,,サザンの日,,指定自動車教習所の日,
+06-26,replace,オリエンテーリングの日,露天風呂の日,語呂合わせ,「ろ(6)てん(・)ぶ(2)ろ(6)」の語呂で湯原温泉が制定、温泉文化として広く知られる,真庭観光WEB（真庭市観光連盟）,https://www.maniwa.or.jp/,制定団体,一日の終わりに疲れをほぐして明日へ備える,オリエンテーリングの日,https://www.library.city.sakura.lg.jp/viewer/info.html?id=287&idSubTop=0,雷記念日,
+06-27,replace,中小零細企業の日,ちらし寿司の日,食べ物,硬い国際デーより備前岡山藩主の逸話に由来するちらし寿司の日が「へえ」となり親しみやすい,株式会社あじかん,https://www.ahjikan.co.jp/memorial_day/,制定団体,彩りや工夫を添えて仕事に楽しさをつくる,演説の日,,メディア・リテラシーの日,
+06-28,keep,貿易記念日,貿易記念日,できごと,パフェの日は公式登録・一次出典未確認のため政府制定の貿易記念日を維持,日本貿易振興機構（ジェトロ）,https://www.jetro.go.jp/ext_images/jetro/japan/yamaguchi/magazine/pdf/vol30.pdf,官公庁,,パフェの日,,国際貿易デー,
+06-29,replace,国際熱帯地域デー,佃煮の日,食べ物,知名度の低い国際デーより全国調理食品工業協同組合の佃煮の日が日本の食卓に身近,全国調理食品工業協同組合,https://zenchoshoku.or.jp/,制定団体,小さな工夫をじっくり煮詰めて完成度を高める,ビートルズ記念日,,星の王子さまの日,
+06-30,keep,国際小惑星デー,国際小惑星デー,できごと,NASA等も発信する宇宙の国際デーで関心を引きやすい（夏越の祓は神事表現に配慮し次点）,NASA,https://www.nasa.gov/blogs/watch-the-skies/2026/06/30/fireflies-and-fireballs-summer-stargazing-with-meteor-watch-day-asteroid-day/,官公庁,,夏越の祓,,ハーフタイムデー,

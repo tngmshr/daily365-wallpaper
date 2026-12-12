@@ -1,0 +1,32 @@
+﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
+12-01,replace,世界エイズデー,映画の日,暮らし・趣味,1896年の日本初上映にちなみ映画産業団体連合会制定・割引デーとしても知名度抜群,映画産業団体連合会,http://www.eidanren.com/activity01.html,制定団体,物語や映像の力から新しい視点をもらう,世界エイズデー,https://www.unaids.org/en/resources/presscentre/featurestories/2006/october/20061020interviewmarcelvansoest,,
+12-02,keep,日本人宇宙飛行記念日,日本人宇宙飛行記念日,できごと,1990年の日本人初宇宙飛行にちなみJAXAも紹介する親しみある日のため維持,JAXA,https://humans-in-space.jaxa.jp/faq/detail/000441.html,官公庁,,,,,
+12-03,keep,国際障害者デー,国際障害者デー,その他,国連総会決議で定められ国内でも障害者週間初日として知名度が高いため維持,ユネスコ・トルコ国内委員会,https://www.unesco.org.tr/Home/Page/1967?slug=UNESCO-Taraf%C4%B1ndan-%C4%B0lan-Edilen-G%C3%BCnler,国連,,カレンダーの日,https://zenkyo.net/,,
+12-04,keep,血清療法の確立,血清療法の確立,できごと,新千円札の北里柴三郎による歴史的業績で話題性があるため維持(人権週間を次点に),北里大学,https://www.kitasato.ac.jp/jp/kinen-shitsu/shibasaburo/lifetime.html,制定団体,,人権週間,https://www.moj.go.jp/JINKEN/jinken03.html,,
+12-05,keep,国際ボランティア・デー,国際ボランティア・デー,その他,国連総会制定で広く知られる国際デーのため維持(アルバムの日を次点に),国連,https://www.un.org/en/node/46611,国連,,アルバムの日,https://www.nakabayashi.co.jp/,,
+12-06,keep,音の日,音の日,暮らし・趣味,エジソンの蓄音機にちなむ日本オーディオ協会制定の親しみある日のため維持,日本オーディオ協会,https://www.jas-audio.or.jp/sound-day,制定団体,,,,,
+12-07,replace,国際民間航空デー,クリスマスツリーの日,季節,1886年に横浜の明治屋で日本初のクリスマスツリーが飾られた由来で季節感が豊か,明治屋,https://www.meidi-ya.co.jp/,制定団体,師走の景色を楽しみつつ年末の予定を整える,国際民間航空デー,https://www.icao.int/international-civil-aviation-day-7-december,,
+12-08,keep,太平洋戦争開戦,太平洋戦争開戦,できごと,日本の現代史における重要な節目のため維持(有機農業の日を次点に),国立公文書館,https://www.archives.go.jp/ayumi/kobetsu/s16_1941_03.html,官公庁,,有機農業の日,https://www.maff.go.jp/j/seisan/kankyo/yuuki/yukinohi.html,,
+12-09,keep,マウスの誕生日,マウスの誕生日,できごと,1968年の公開実演にちなむ身近なITの「へえ」の日のため維持,Doug Engelbart Institute,https://www.dougengelbart.org/mousesite/1968Demo.html,制定団体,,,,,
+12-10,keep,世界人権デー,世界人権デー,その他,世界人権宣言採択日にちなむ有名な国連国際デーのため維持,UNESCO,https://www.unesco.org/en/days/human-rights,国連,,,,,
+12-11,replace,国際山岳デー,胃腸の日,語呂合わせ,12(いに)11(いい)の語呂合わせで日本OTC医薬品協会制定・年末の会食時期に合う,日本OTC医薬品協会,https://www.jsmi.jp/,制定団体,年末の忙しさの中でも食事と休息を大事にする,百円玉記念日,https://www.mint.go.jp/,国際山岳デー,https://www.fao.org/mountain-partnership/events/international-mountain-day/en
+12-12,replace,ユニバーサル・ヘルス・カバレッジ・デー,漢字の日,語呂合わせ,12(いい字)12(一字)の語呂合わせで毎年「今年の漢字」発表があり知名度抜群,日本漢字能力検定協会,https://www.kanken.or.jp/kotoshinokanji/,制定団体,今年一年を表す一文字を思い浮かべて振り返る,バッテリーの日,https://www.baj.or.jp/,ユニバーサル・ヘルス・カバレッジ・デー,https://documents.un.org/doc/undoc/gen/n17/439/27/pdf/n1743927.pdf
+12-13,keep,ビタミンの日,ビタミンの日,暮らし・趣味,鈴木梅太郎の研究報告にちなむ日本ビタミン学会紹介の身近な日のため維持,日本ビタミン学会,https://www.vitamin-society.jp/qa/,制定団体,,,,,
+12-14,keep,南極の日,南極の日,できごと,アムンセンの南極点到達にちなみ知名度と冬の季節感があるため維持,国立極地研究所,https://nipr-blog.nipr.ac.jp/science-museum/cat-4/1214-c38c.html,官公庁,,,,,
+12-15,replace,世界トルコ語族言語デー,観光バス記念日,できごと,1925年の日本初の定期観光バス運行開始にちなみ親しみやすい,はとバス,https://www.hatobus.co.jp/,制定団体,初めて訪れる人にも伝わる道案内を心がける,世界トルコ語族言語デー,https://www.unesco.org.tr/Home/Page/1967?slug=UNESCO-Taraf%C4%B1ndan-%C4%B0lan-Edilen-G%C3%BCnler,,
+12-16,keep,東京・横浜で電話交換業務開始,東京・横浜で電話交換業務開始,できごと,電話創業の日として知られる通信史の節目でNTT東日本一次資料ありのため維持,NTT東日本,https://www.ntt-east.co.jp/databook/pdf/2024_allpage.pdf,制定団体,,,,,
+12-17,keep,飛行機の日,飛行機の日,できごと,ライト兄弟の初飛行にちなみ世界的に知名度が高いため維持,岩沼市広報,https://www.city.iwanuma.miyagi.jp/shisei/koho/documents/iwa25..12p1-22.pdf,官公庁,,,,,
+12-18,replace,国際移住者デー,東京駅完成記念日,できごと,1914年の東京駅完成式にちなみ広く親しまれるランドマークの歴史の日,Tokyo Station City,http://www.tokyostationcity.com/learning/history.html,制定団体,人と情報が行き交う要所ほど丁寧に整える,国連加盟記念日,https://www.mofa.go.jp/mofaj/gaiko/un/index.html,国際移住者デー,https://documents.un.org/doc/undoc/gen/n00/564/97/pdf/n0056497.pdf
+12-19,keep,日本初の動力飛行,日本初の動力飛行,できごと,徳川好敏の初飛行にちなむ日本の航空史の節目で国立国会図書館一次資料ありのため維持,国立国会図書館,https://www.ndl.go.jp/kaleido/entry/5/1.html,官公庁,,,,,
+12-20,replace,国際人間の連帯デー,デパート開業の日,できごと,1904年三越呉服店のデパートメントストア宣言にちなむ(ブリの日は一次情報未確認),三越伊勢丹ホールディングス,https://www.imhds.co.jp/,制定団体,相手の目線に立って分かりやすい案内を整える,国際人間の連帯デー,https://indonesia.un.org/en/312449-united-nations-indonesia-events-and-international-days-2026,,
+12-21,keep,世界バスケットボールデー,世界バスケットボールデー,暮らし・趣味,国連総会制定のスポーツ国際デーで一般にも親しみやすいため維持,国連,https://documents.un.org/doc/undoc/gen/n23/256/73/pdf/n2325673.pdf,国連,,,,,
+12-22,keep,冬至,冬至,季節,二十四節気の一つ(年別データ対応済み)のため維持,国立天文台,https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html,官公庁,,,,,
+12-23,keep,東京タワー完成の日,東京タワー完成の日,できごと,1958年完成の象徴的ランドマークで知名度抜群のため維持,TOKYO TOWER,https://gallery.tokyotower.co.jp/imperial_family.html,制定団体,,,,,
+12-24,replace,国際サイバー犯罪対策デー,クリスマス・イブ,祝日・年中行事,冬の季節行事として圧倒的知名度がある(文化的行事として扱う前提・要確認),在日米国大使館,https://jp.usembassy.gov/ja/about-us-ja/our-relationship-ja/policy-highlights-ja/christmas-ja/,官公庁,身近な人へ温かい言葉を添えて一日を過ごす,国際サイバー犯罪対策デー,https://documents.un.org/doc/undoc/gen/n24/426/74/pdf/n2442674.pdf?OpenElement=,,
+12-25,replace,昭和への改元,クリスマス,祝日・年中行事,国内外で最も知られる冬の年中行事(宗教布教を避け文化的行事として扱う前提),在日米国大使館,https://jp.usembassy.gov/ja/about-us-ja/our-relationship-ja/policy-highlights-ja/christmas-ja/,官公庁,感謝の気持ちを形にして周囲と温かく過ごす,昭和への改元,https://www.archives.go.jp/ayumi/kobetsu/t15_1926_01.html,スケートの日,https://www.skatingjapan.or.jp/
+12-26,keep,ボクシング・デー,ボクシング・デー,祝日・年中行事,英国の公的休日でクリスマス翌日の節目として分かりやすいため維持,英国政府,https://www.gov.uk/bank-holidays,官公庁,,,,,
+12-27,replace,感染症流行対策の国際デー,浅草仲見世記念日,できごと,1885年の浅草仲見世開業にちなみ年末の風物詩として親しみやすい,浅草仲見世商店街,https://www.asakusa-nakamise.jp/,制定団体,にぎやかな年末こそ足元を確かめて落ち着く,ピーターパンの日,https://horipro-stage.jp/stage/peterpan/,感染症流行対策の国際デー,https://documents.un.org/doc/undoc/gen/n20/345/68/pdf/n2034568.pdf?OpenElement=
+12-28,keep,仕事納め,仕事納め,祝日・年中行事,官公庁の年末の節目として全国的に定着しているため維持,人事院,https://www.jinji.go.jp/shinsei/jyohokoukai_annai.html,官公庁,,,,,
+12-29,replace,清水トンネル貫通,福の日,食べ物,おせち料理で福を招く12月29(ふく)の語呂合わせで紀文食品制定・記念日協会認定,紀文食品,https://www.kibun.co.jp/knowledge/shogatsu/,制定団体,新しい年を気持ちよく迎える準備を整える,清水トンネル貫通,https://www.city.minamiuonuma.niigata.jp/fs/2/6/2/1/0/8/_/%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E5%B8%82%E5%88%B6%E6%96%BD%E8%A1%8C20%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E8%AA%8C%EF%BC%88%E5%8D%98%E3%83%9A%E3%83%BC%E3%82%B8%EF%BC%89.pdf,,
+12-30,keep,地下鉄記念日,地下鉄記念日,できごと,1927年の東洋初地下鉄開業にちなむ知名度のある記念日のため維持,東京メトロ,https://www.tokyometro.jp/corporate/profile/history/index.html,制定団体,,,,,
+12-31,keep,大晦日,大晦日,祝日・年中行事,1年を締めくくる主要な年中行事のため維持,農林水産省,https://www.maff.go.jp/j/pr/aff/1712/characterinformation.html,官公庁,,,,,

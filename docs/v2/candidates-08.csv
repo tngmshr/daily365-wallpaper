@@ -1,0 +1,32 @@
+﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
+08-01,keep,水の日,水の日,水道,水資源の大切さを考える国の公式記念日(水関連のため維持),国土交通省,https://www.mlit.go.jp/mizukokudo/mizsei/tochimizushigen_mizsei_tk1_000012.html,官公庁,,,,,
+08-02,replace,学制の発布,ハーブの日,暮らし・趣味,8(ハ)2(ーブ)の語呂合わせでエスビー食品制定・日本記念日協会認定,エスビー食品,https://www.sbfoods.co.jp/,制定団体,よい香りで気分転換し午後の作業を整える,学制の発布,https://www.archives.go.jp/exhibition/digital/meiji/contents1_01/,,
+08-03,replace,司法書士の日,ハチミツの日,食べ物,8(はち)3(みつ)の語呂合わせで全日本はちみつ協同組合等制定・広く知られる,全日本はちみつ協同組合,https://www.j-h-c.or.jp/,制定団体,こまめな積み重ねが大きな実りにつながる,司法書士の日,https://www.shihohyo.or.jp/column/post_1125/,,
+08-04,keep,橋の日,橋の日,語呂合わせ,8(は)4(し)の語呂合わせで日本記念日協会認定・水辺にもなじみ深い,宮崎「橋の日」実行委員会,https://hashinohi.jp/info/1464/,制定団体,,箸の日,https://hashi-bunka.com/,,
+08-05,keep,山形花笠まつり,山形花笠まつり,祝日・年中行事,東北を代表する夏の風物詩で季節感と知名度が高い,山形花笠まつり実行委員会,https://www.hanagasa.jp/about/,制定団体,,,,,
+08-06,keep,広島平和記念式典,広島平和記念式典,祝日・年中行事,全国的に重要な平和祈念の行事のため維持,広島市,https://www.city.hiroshima.lg.jp/shisei/kouchou/1021840/1006003/1027507/1011681.html,官公庁,,,,,
+08-07,replace,機械の日,バナナの日,食べ物,8(バ)7(ナナ)の語呂合わせで日本バナナ輸入組合制定・夏の知名度が高い,日本バナナ輸入組合,https://www.banana.co.jp/,制定団体,朝食や間食を整えて夏の体力を切らさない,鼻の日,https://www.jibika.or.jp/,機械の日,https://www.jsme.or.jp/event_project/machine-day/
+08-08,replace,ジェネシスの打ち上げ,そろばんの日,暮らし・趣味,玉をはじく音パチ(8)パチ(8)に由来し全国珠算教育連盟制定の定番日,全国珠算教育連盟,http://www.soroban.or.jp/,制定団体,数字や計算をもう一呼吸おいて確かめる,世界猫の日,https://www.ifaw.org/,ジェネシスの打ち上げ,https://science.nasa.gov/mission/genesis/
+08-09,keep,ながさき平和の日,ながさき平和の日,祝日・年中行事,全国的に重要な平和祈念の日のため維持,長崎市,https://www.city.nagasaki.lg.jp/uploaded/attachment/47026.pdf,官公庁,,,,,
+08-10,keep,道の日,道の日,その他,国土交通省制定の公式記念日で暮らしに身近なため維持,国土交通省,https://www.mlit.go.jp/road/soudan/soudan_01b_01.html,官公庁,,宿の日,https://yado-no-hi.jp/,ハトの日,https://www.hato.co.jp/
+08-11,keep,山の日,山の日,祝日・年中行事,国民の祝日のため維持,内閣府,https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html,法令,,,,,
+08-12,replace,国際青少年デー,世界ゾウの日,その他,ゾウ保護を呼びかける国際記念日で動物園イベント等でも親しまれる,World Elephant Day,https://worldelephantday.org/,制定団体,大きな課題も一歩ずつ落ち着いて向き合う,国際青少年デー,https://www.unesco.org/en/days/youth,ハイジの日,https://www.feiler-jp.com/
+08-13,replace,ステンレス鋼の誕生,左利きの日,暮らし・趣味,毎年ニュースやSNSでも広く話題になる親しみのある国際記念日,Left-Handers Club,https://lefthandersday.com/,制定団体,いつもと違う視点から進め方を見直してみる,ステンレス鋼の誕生,https://www.sheffield.gov.uk/sites/default/files/docs/libraries-and-archives/archives-and-local-studies/research/Stainless-Steel-and-Harry-Brearley-v-1-1--PDF--578-KB-.pdf,,
+08-14,replace,米国で社会保障法が成立,専売特許の日,できごと,1885年の日本初の特許第1号交付にちなむ特許庁ゆかりの有名な歴史の日,特許庁,https://www.jpo.go.jp/introduction/rekishi/seido-rekishi.html,官公庁,小さな工夫や気づきを書き留めて次に生かす,水泳の日,https://aquatics.or.jp/,米国で社会保障法が成立,https://www.archives.gov/milestone-documents/social-security-act
+08-15,keep,戦没者を追悼し平和を祈念する日,戦没者を追悼し平和を祈念する日,祝日・年中行事,全国的に重要な追悼と平和祈念の日のため維持,厚生労働省,https://www.mhlw.go.jp/stf/web_magazine/closeup/53.html,官公庁,,,,,
+08-16,keep,16連射の日,16連射の日,暮らし・趣味,日本記念日協会認定で親しみと話題性があるため維持,日本記念日協会,https://www.kinenbi.gr.jp/yurai.php?TYPE=ofi&MD=3&NM=3598,記念日協会,,,,,
+08-17,replace,インドネシア独立記念日,パイナップルの日,食べ物,8(パ)1(イ)7(ナ)の語呂合わせでドール制定・日本記念日協会認定,ドール,https://www.dole.co.jp/,制定団体,さわやかな気持ちで後半の予定に取り組む,インドネシア独立記念日,https://kemlu.go.id/files/repositori/72883/INDONESIA%20BUZZ%202018%20First%20Edition.pdf,,
+08-18,replace,タイ国家科学の日,ビーフンの日,食べ物,米の日(八十八)にちなむお米の麺の記念日でケンミン食品制定・記念日協会認定,ケンミン食品,https://www.kenmin.co.jp/,制定団体,手早く整えられる段取りを一つ持っておく,高校野球記念日,https://www.jhbf.or.jp/,タイ国家科学の日,https://www.prd.go.th/th/content/category/detail/id/31/iid/316340
+08-19,replace,世界人道デー,バイクの日,語呂合わせ,8(バ)1(イ)9(ク)の語呂合わせで旧総務庁制定・交通安全啓発として知名度が高い,日本自動車工業会,https://bikeday.jama.or.jp/,制定団体,移動や外出の前に安全確認をもう一拍おく,世界人道デー,https://www.unic.or.jp/news_press/messages_speeches/sg/4548/?lang=en,,
+08-20,keep,交通信号設置記念日,交通信号設置記念日,できごと,1931年の国内初の三色信号機設置に由来する身近な「へえ」の日,大阪府警察,https://www.police.pref.osaka.lg.jp/ochikakunokeisatsusho/keisatsushobetsujoho/42/tubuyaki/backnumber/21883.html,官公庁,,,,,
+08-21,keep,献血の日,献血の日,その他,閣議決定に基づく全国的な記念日で知名度が高いため維持,日本赤十字社,https://www.jrc.or.jp/donation/blood/news/160818_004397.html,制定団体,,,,,
+08-22,replace,アメリカズカップの始まり,チンチン電車の日,できごと,1903年の東京初の路面電車開通に由来し日本記念日協会登録・親しみやすい,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,決まった流れを守りつつ周囲に気を配る,アメリカズカップの始まり,https://www.americascup.com/history/1_WHERE-IT-ALL-BEGAN-A-RACE-AROUND-THE-ISLE-OF-WIGHT,はいチーズ！の日,https://www.kinenbi.gr.jp/
+08-23,keep,処暑,処暑,季節,二十四節気の一つ(年別データ対応済み)のため維持,国立天文台,https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html,官公庁,,,,,
+08-24,keep,ジャパンパラリンピックデー,ジャパンパラリンピックデー,暮らし・趣味,日本パラリンピック委員会公式制定日でスポーツの話題として親しみやすい,日本パラリンピック委員会,https://www.parasports.or.jp/paralympic/report/rep067.html,制定団体,,,,,
+08-25,replace,東京飛行場の開港,即席ラーメン記念日,食べ物,1958年の世界初チキンラーメン発売日にちなみ日清食品制定・知名度抜群,日清食品グループ,https://www.nissin.com/jp/news/753,制定団体,身近な不便に気づく目が新しい工夫を生む,東京飛行場の開港,https://www.mlit.go.jp/page/kanbo01_hy_001626.html,,
+08-26,keep,火山防災の日,火山防災の日,その他,法律で定められた国の公式防災啓発日のため維持,気象庁,https://www.data.jma.go.jp/vois/data/filing/kazanbosai/02_shoukai.html,官公庁,,,,,
+08-27,keep,世界湖沼の日,世界湖沼の日,水道,湖沼の保全に関わる国連の国際デー(水関連として維持しジェラートの日を次点に),国連環境計画,https://www.unep.org/events/un-day/world-lake-day-2025,国連,,ジェラートの日,https://italiangelato-kyokai.com/?p=449,,
+08-28,replace,日本テレビ本放送開始,テレビCMの日,できごと,1953年の民放初放送と初CMにちなみ民放連制定・一般にも親しみやすい,日本民間放送連盟,https://www.j-ba.or.jp/,制定団体,伝えたい要点を短く分かりやすくまとめる,気象予報士の日,https://www.jmbda.or.jp/,日本テレビ本放送開始,https://info.ntv.co.jp/company/history/
+08-29,replace,文化財保護法施行,焼肉の日,食べ物,8(や)2(き)9(にく)の語呂合わせで全国焼肉協会制定・知名度抜群,全国焼肉協会,https://www.yakiniku.or.jp/,制定団体,夏の疲れをためないよう食事で力をつける,文化財保護法施行,https://www.bunka.go.jp/seisaku/bunkazai/hokoku/yukeibunkazai/seiri.html,,
+08-30,replace,国際行方不明者デー,富士山測候所記念日,できごと,1895年の野中到による富士山頂観測所開設に由来(冒険家の日は記念日協会未登録),富士山測候所を活用する会,https://npofuji3776.org/,制定団体,粘り強い観測と記録が確かな判断を支える,国際行方不明者デー,https://www.icrc.org/en/document/international-day-disappeared-georgia,,
+08-31,replace,国際過量服薬啓発デー,野菜の日,食べ物,8(や)3(さ)1(い)の語呂合わせで全国青果物商業協同組合連合会等制定・知名度抜群,全国青果物商業協同組合連合会,https://zenseiren.or.jp/,制定団体,バランスのよい食事と生活リズムを心がける,国際過量服薬啓発デー,https://www.dea.gov/ioad,,
