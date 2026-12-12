@@ -142,7 +142,7 @@ void main() {
     expect(find.text(tips['01-24']!), findsNothing);
   });
 
-  testWidgets('2029 年は立春が 02-03、もとの 02-03 の題材は 02-04 に移る', (tester) async {
+  testWidgets('2029 年は節分が 02-02・立春が 02-03 に動き、もとの 02-02 の題材は 02-04 に移る', (tester) async {
     var now = DateTime(2029, 2, 3, 9);
     await show(tester, () => now);
     await tester.pump(); // 年別の壁紙が読めず、文章のカードに替わる
@@ -153,8 +153,8 @@ void main() {
     now = DateTime(2029, 2, 4, 9);
     await resume(tester);
     await tester.pump();
-    expect(find.text(tips['02-03']!), findsOneWidget);
-    expect(find.text(titles['02-03']!), findsOneWidget);
+    expect(find.text(tips['02-02']!), findsOneWidget);
+    expect(find.text(titles['02-02']!), findsOneWidget);
     expect(find.textContaining('2月4日'), findsOneWidget);
   });
 

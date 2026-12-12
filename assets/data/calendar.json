@@ -1249,6 +1249,22 @@
     },
     {
       "date": "03-20",
+      "title": "ランドセルの日",
+      "kind": "記念日",
+      "summary": "3と2と1を足すと小学校の修業年数である6になることから、6年間を共にしたランドセルへの感謝を込めて親しまれている春の記念日です。",
+      "work_tip": "初心を思い出し今の自分の成長を確かめる",
+      "visual": "culture",
+      "theme": "education",
+      "scene": "A calm editorial illustration of an open book and stacked notebooks on a school desk near a bright window, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces.",
+      "sources": [
+        {
+          "label": "一般社団法人日本鞄協会 ランドセル工業会",
+          "url": "https://www.randoseru.gr.jp/"
+        }
+      ]
+    },
+    {
+      "date": "03-21",
       "solar_term": "春分",
       "title": "春分の日",
       "kind": "年中行事",
@@ -1261,22 +1277,6 @@
         {
           "label": "内閣府「国民の祝日について」",
           "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
-        }
-      ]
-    },
-    {
-      "date": "03-21",
-      "title": "ランドセルの日",
-      "kind": "記念日",
-      "summary": "3と2と1を足すと小学校の修業年数である6になることから、6年間を共にしたランドセルへの感謝を込めて親しまれている春の記念日です。",
-      "work_tip": "初心を思い出し今の自分の成長を確かめる",
-      "visual": "culture",
-      "theme": "education",
-      "scene": "A calm editorial illustration of an open book and stacked notebooks on a school desk near a bright window, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces.",
-      "sources": [
-        {
-          "label": "一般社団法人日本鞄協会 ランドセル工業会",
-          "url": "https://www.randoseru.gr.jp/"
         }
       ]
     },
