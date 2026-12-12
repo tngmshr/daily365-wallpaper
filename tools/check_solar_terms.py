@@ -26,10 +26,19 @@ CHECK_CSV = ROOT / "docs" / "solar_terms_check.csv"
 YEARS = range(2027, 2035)
 FIELDS = ["year", "term", "longitude", "published_jst", "published_source", "computed_jst"]
 
-# Apparent solar longitude of each term, and the dates it can fall on in this century.
-LONGITUDES = {"立春": 315, "夏至": 90, "処暑": 150, "冬至": 270}
-WINDOWS = {"立春": {"02-03", "02-04", "02-05"}, "夏至": {"06-20", "06-21", "06-22"},
-           "処暑": {"08-22", "08-23", "08-24"}, "冬至": {"12-21", "12-22", "12-23"}}
+# Apparent solar longitude of each term, derived days, and the dates they can fall on in this century.
+LONGITUDES = {"立春": 315, "春分": 0, "夏至": 90, "処暑": 150, "秋分": 180, "冬至": 270}
+DERIVED = {"節分": ("立春", -1)}
+ALL_TERMS = set(LONGITUDES) | set(DERIVED)
+WINDOWS = {
+    "節分": {"02-02", "02-03", "02-04"},
+    "立春": {"02-03", "02-04", "02-05"},
+    "春分": {"03-19", "03-20", "03-21"},
+    "夏至": {"06-20", "06-21", "06-22"},
+    "処暑": {"08-22", "08-23", "08-24"},
+    "秋分": {"09-22", "09-23", "09-24"},
+    "冬至": {"12-21", "12-22", "12-23"},
+}
 PUBLISHED_TOLERANCE = timedelta(minutes=2)  # computation vs. almanac (rounded to the minute)
 CLOSE_TO_MIDNIGHT = timedelta(minutes=30)
 
@@ -59,11 +68,20 @@ def check(terms: dict, rows: list[dict], calendar: dict | None = None) -> tuple[
         if not dates:
             errors.append(f"{year}: missing in solar_terms.json")
             continue
-        if set(dates) != set(LONGITUDES):
+        if set(dates) != ALL_TERMS:
             errors.append(f"{year}: terms {sorted(dates)}")
         for term, key in dates.items():
             if term in WINDOWS and key not in WINDOWS[term]:
                 errors.append(f"{year} {term}: {key} is outside {sorted(WINDOWS[term])}")
+        for term, (base_term, offset_days) in DERIVED.items():
+            if term in dates and base_term in dates:
+                base_date = datetime.strptime(f"{year}-{dates[base_term]}", "%Y-%m-%d")
+                expected_derived = (base_date + timedelta(days=offset_days)).strftime("%m-%d")
+                if dates[term] != expected_derived:
+                    errors.append(
+                        f"{year} {term}: solar_terms.json {dates[term]}, "
+                        f"expected {expected_derived} ({base_term} {offset_days:+d}d)"
+                    )
         source = sources.get(str(year), "")
         if not (f"/yoko/{year}/" in source or source.startswith("計算値")):
             errors.append(f"{year}: _sources is neither the {year} almanac nor marked 計算値: {source!r}")
@@ -113,7 +131,7 @@ def check_calendar(terms: dict, calendar: dict) -> list[str]:
 
     errors = []
     base = {row["solar_term"]: row["date"] for row in calendar_rows(calendar) if row.get("solar_term")}
-    if set(base) != set(LONGITUDES):
+    if set(base) != ALL_TERMS:
         errors.append(f"calendar.json solar_term entries {sorted(base)}")
     for term, key in base.items():
         if term in WINDOWS and key not in WINDOWS[term]:

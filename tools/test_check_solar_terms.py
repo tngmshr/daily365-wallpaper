@@ -67,6 +67,12 @@ class SolarTermCheckTests(unittest.TestCase):
         errors, _ = check(self.terms, self.rows, calendar)
         self.assertTrue(any("solar_term entries" in message for message in errors), errors)
 
+    def test_setsubun_must_precede_risshun(self):
+        terms = copy.deepcopy(self.terms)
+        terms["2029"]["節分"] = "02-03"  # 2029 立春 is 02-03, so 節分 must be 02-02
+        errors, _ = check(terms, self.rows)
+        self.assertTrue(any("2029 節分" in message for message in errors), errors)
+
 
 if __name__ == "__main__":
     unittest.main()

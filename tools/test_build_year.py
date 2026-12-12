@@ -113,12 +113,12 @@ class BuildYearTests(unittest.TestCase):
                 self.assertCountEqual([row["title"] for row in rows.values()], expected)
 
     def test_setsubun_side_of_risshun_moves_with_it(self):
-        # 2029: 立春 is 02-03 (節分 02-02). The 02-03 base topic moves to 02-04 instead of vanishing.
+        # 2029: 立春 is 02-03 and 節分 is 02-02. Both move one day earlier and the 02-02 topic moves to 02-04.
         before = {row["date"]: row for row in calendar_rows(self.base)}
         result = {row["date"]: row for row in calendar_rows(build_year(2029))}
+        self.assertEqual(result["02-02"]["title"], "節分")
         self.assertEqual(result["02-03"]["title"], "立春")
-        self.assertEqual(result["02-04"]["title"], before["02-03"]["title"])
-        self.assertEqual(result["02-02"]["title"], before["02-02"]["title"])
+        self.assertEqual(result["02-04"]["title"], before["02-02"]["title"])
 
     def test_years_before_2027_use_the_base_data(self):
         self.assertEqual([slot_for(year) for year in range(2024, 2032)], [1, 1, 1, 1, 2, 3, 4, 1])

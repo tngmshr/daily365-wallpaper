@@ -45,6 +45,11 @@ MOVABLE = ("小寒", "大寒", "立春", "雨水", "啓蟄", "春分", "清明",
            "小暑", "大暑", "立秋", "処暑", "白露", "秋分", "寒露", "霜降", "立冬", "小雪", "大雪", "冬至",
            "節分", "彼岸", "土用", "八十八夜", "入梅", "半夏生", "二百十日", "二百二十日")
 SENSITIVE = re.compile(r"神事|祭祀|宮中|皇|忌|戦争|戦没|事件|事故|震災|追悼|慰霊|テロ|領土|自殺|依存症|原爆|空襲")
+NATIONAL_HOLIDAYS = {
+    "元日", "成人の日", "建国記念の日", "天皇誕生日", "春分の日", "昭和の日",
+    "憲法記念日", "みどりの日", "こどもの日", "海の日", "山の日", "敬老の日",
+    "秋分の日", "スポーツの日", "文化の日", "勤労感謝の日",
+}
 SCENE_BANNED = re.compile(r"\b(text|letters?|logo|flag|weapon|gun|sword|blood|god|goddess|buddha|jesus|deity)\b", re.I)
 DATE_KEY = re.compile(r"^\d{2}-\d{2}$")
 IMAGE_SUFFIXES = (".webp", ".png", ".jpg")
@@ -158,7 +163,7 @@ def check_row(label: str, row, themes: set[str], terms: set[str],
         errors.append(f"{label} scene has {words} words")
     if SCENE_BANNED.search(row["scene"]):
         warnings.append(f"{label} scene mentions a banned motif: {row['scene']}")
-    if SENSITIVE.search(title + summary):
+    if title not in NATIONAL_HOLIDAYS and SENSITIVE.search(title + summary):
         warnings.append(f"{label} sensitive keyword: {title}")
 
     sources = row["sources"]

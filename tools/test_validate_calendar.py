@@ -107,6 +107,15 @@ class ValidateCalendarTests(unittest.TestCase):
         slots[4][key] = slots[4][key] | {"date": "12-31"}
         self.assertError(self.run_validate(slots=slots), f"slot4/{key}: date '12-31' does not match")
 
+    def test_national_holidays_skip_sensitive_warning(self):
+        data = copy.deepcopy(self.data)
+        _, warnings, _ = validate(data, self.slots, self.themes, self.terms, illustrations=None)
+        self.assertFalse(any("02-23 sensitive keyword" in message for message in warnings), warnings)
+        non_holiday = copy.deepcopy(data["entries"][0]) | {"title": "皇室ゆかりの記念日"}
+        data["entries"][0] = non_holiday
+        _, warnings, _ = validate(data, self.slots, self.themes, self.terms, illustrations=None)
+        self.assertTrue(any("01-01 sensitive keyword" in message for message in warnings), warnings)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -186,6 +186,72 @@
    "covers": "冬の行事・季節",
    "visual": "seasonal",
    "scene": "A calm editorial illustration of snow-covered pine branches and a warm lantern on a winter evening, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "food_japanese",
+   "covers": "和食・ごはん・おにぎり・和惣菜・鍋",
+   "visual": "food",
+   "scene": "A calm editorial illustration of a ceramic bowl of steamed rice, a small plate of pickles, chopsticks and a teacup on a wooden tray, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "food_casual",
+   "covers": "洋食・中華・麺・パン・肉料理・定番グルメ",
+   "visual": "food",
+   "scene": "A calm editorial illustration of a warm bowl of noodles beside a freshly baked loaf and a simple ceramic plate on a linen cloth, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "food_sweets",
+   "covers": "ケーキ・お菓子・甘味・アイス・和菓子・飲み物",
+   "visual": "food",
+   "scene": "A calm editorial illustration of a simple slice of cake, small baked biscuits and a warm cup of tea on a pastel plate, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "food_produce",
+   "covers": "果物・野菜・木の実・旬の食材",
+   "visual": "food",
+   "scene": "A calm editorial illustration of a woven basket filled with fresh seasonal fruits, leafy greens and root vegetables on a kitchen table, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "pets",
+   "covers": "猫・犬・ペット・身近な動物",
+   "visual": "nature",
+   "scene": "A calm editorial illustration of a curled sleeping cat and a small sitting dog resting near a sunlit window cushion, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "fashion_goods",
+   "covers": "服・ニット・靴・メガネ・身だしなみ・持ち物",
+   "visual": "culture",
+   "scene": "A calm editorial illustration of a neatly folded knit sweater, a pair of leather shoes and plain eyeglasses beside a wooden shelf, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "play_games",
+   "covers": "ゲーム・おもちゃ・遊園地・娯楽・趣味",
+   "visual": "culture",
+   "scene": "A calm editorial illustration of wooden building blocks, colorful round capsules and a small ferris wheel silhouette in the distance, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "relax_bath",
+   "covers": "風呂・温泉・サウナ・休養・くつろぎ",
+   "visual": "health",
+   "scene": "A calm editorial illustration of a wooden bath bucket, a folded white towel and gentle steam rising over warm water, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "holiday_celebration",
+   "covers": "祝日・お祝い・記念行事・節目の日",
+   "visual": "seasonal",
+   "scene": "A calm editorial illustration of a small vase of seasonal blossoms, a folded decorative ribbon and warm morning light across a quiet table, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "home_cleaning",
+   "covers": "掃除・手入れ・整理・暮らしの道具",
+   "visual": "work",
+   "scene": "A calm editorial illustration of a natural fiber scrub brush, a neatly folded cotton cloth and a tidy wooden desk organizer, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
+  },
+  {
+   "id": "travel_outing",
+   "covers": "旅・観光・街歩き・お出かけ",
+   "visual": "travel",
+   "scene": "A calm editorial illustration of a small canvas travel bag, a folded paper map and a compass resting on a wooden bench, in soft natural light. Simple shapes and gentle shadows leave open space above, with no lettering, numbers, logos, flags, weapons, or recognizable faces."
   }
  ]
 }
