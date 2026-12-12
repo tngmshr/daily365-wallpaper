@@ -1,12 +1,12 @@
 ﻿﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
 01-01,keep,元日,元日,祝日・年中行事,国民の祝日であり1年の始まりとして最上位の知名度,内閣府「国民の祝日について」,https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html,法令,,鉄腕アトムの日,,神戸港開港記念日,
 01-02,keep,初夢の日,初夢の日,祝日・年中行事,正月の代表的な年中行事で誰にとっても親しみやすい,外務省 Kids Web Japan,https://web-japan.org/kidsweb/ja/explore/calendar/january/hatsuyume.html,官公庁,,書き初めの日,,初売り,
-01-03,keep,ひとみの日,ひとみの日,語呂合わせ,「ひと(1)み(3)」の語呂で広く知られ目の健康にも親しみやすい,京都市中央図書館だより,https://www2.kyotocitylib.jp/wysiwyg/file/download/35/855,官公庁,,駆け落ちの日,,戊辰戦争開戦の日,
+01-03,keep,ひとみの日,ひとみの日,語呂合わせ,「ひと(1)み(3)」の語呂で広く知られ目の健康にも親しみやすく他に上位候補がない,京都市中央図書館だより,https://www2.kyotocitylib.jp/wysiwyg/file/download/35/855,官公庁,,みたらしだんごの日,https://www.kinenbi.gr.jp/,くるみパンの日,https://www.kinenbi.gr.jp/
 01-04,keep,仕事始め,仕事始め,祝日・年中行事,年始の代表的な節目で官公庁や企業の動き出しとして定着,長野県公式（仕事始め）,https://www.pref.nagano.lg.jp/koho/kensei/koho/chijikaiken/2018/20181214.html,官公庁,,石の日,,世界点字デー,
 01-05,keep,囲碁の日,囲碁の日,語呂合わせ,「い(1)ご(5)」の語呂で日本棋院が制定し広く親しまれている,日本棋院,https://www.nihonkiin.or.jp/news/etc/15.html,制定団体,,いちごの日（イチゴ世代）,,紬の日,
 01-06,keep,東京消防出初式,東京消防出初式,祝日・年中行事,毎年1月6日にニュースで報道される新春の定番行事,東京消防庁,https://www.tfd.metro.tokyo.lg.jp/fs/koganei/page_00104.html,官公庁,,ケーキの日,,色の日,
 01-07,keep,人日の節句,人日の節句,祝日・年中行事,五節句の一つで七草粥の風習として広く定着している,農林水産省,https://www.maff.go.jp/j/pr/aff/1712/characterinformation.html,官公庁,,爪切りの日,,七草の日,
-01-08,keep,イヤホンの日,イヤホンの日,語呂合わせ,「イ(1)ヤ(8)ホン」の語呂合わせで日常の身近な道具として親しみやすい,イヤホンナビ,https://www.earphones.jp/earphones-day.php,制定団体,,勝負事の日,,外国郵便の日,
+01-08,replace,イヤホンの日,平成スタートの日,できごと,1989年に新元号「平成」が施行された時代の節目でイヤホンの日より全国的な知名度が高い,国立公文書館デジタルアーカイブ「元号を改める政令」,https://www.digital.archives.go.jp/file/4733817,官公庁,新しい流れを柔軟に受け入れて一歩進む,イヤホンの日,https://www.earphones.jp/earphones-day.php,外国郵便の日,
 01-09,keep,iPhoneの発表,iPhoneの発表,できごと,生活を変えたスマホの登場として一般の知名度・話題性が高い,Apple Newsroom,https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/,制定団体,,風邪の日,,クイズの日（とんちの日）,
 01-10,keep,110番の日,110番の日,語呂合わせ,警察庁制定で毎年テレビや地域で周知される高い知名度,警察庁,https://www.npa.go.jp/hakusyo/h15/html/E2203010.html,官公庁,,かんぴょうの日,,明太子の日,
 01-11,keep,鏡開き,鏡開き,祝日・年中行事,正月の鏡餅をいただく定番の年中行事で知名度が高い,農林水産省,https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_01.html,官公庁,,塩の日,,めんの日,
@@ -17,7 +17,7 @@
 01-16,keep,藪入り,藪入り,祝日・年中行事,奉公人の休日の風習として歳時記やカレンダーで広く知られる,東京都立図書館,https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/saijiki/spring.html,官公庁,,ヒーローの日,,囲炉裏の日,
 01-17,keep,防災とボランティアの日,防災とボランティアの日,その他,政府制定の全国的な記念日で毎年大きく取り上げられる,内閣府,https://www.bousai.go.jp/kyoiku/volunteer/detail_kakugi.html,官公庁,,おむすびの日,https://www.kinenbi.gr.jp/,防災とボランティア週間,
 01-18,replace,都バスの日,118番の日,語呂合わせ,都バスは東京中心だが118番の日は海上保安庁制定で全国的に知られる,海上保安庁,https://www.kaiho.mlit.go.jp/doc/tel118.html,官公庁,緊急時の連絡先をもう一度見直しておく,都バスの日,https://www.kotsu.metro.tokyo.jp/about/ayumi/bus.html,カップスターの日,
-01-19,keep,空気清浄機の日,空気清浄機の日,暮らし・趣味,「いい(1)く(1)うき(9)」の語呂で日本電機工業会制定、冬の生活になじむ,日本電機工業会,https://www.jema-net.or.jp/living/kuusei/qa.html,制定団体,,家庭消火器点検の日,,のど自慢の日,https://www.nhk.or.jp/nodojiman/
+01-19,replace,空気清浄機の日,のど自慢の日,できごと,1946年にNHKラジオ「のど自慢素人音楽会」が始まった日で空気清浄機の日より知名度・親しみが高い,NHK「NHKのど自慢」公式,https://www.nhk.or.jp/nodojiman/,制定団体,緊張する場面こそ大きな声で明るく始める,家庭消火器点検の日,,空気清浄機の日,https://www.jema-net.or.jp/living/kuusei/qa.html
 01-20,replace,二十日正月,シマエナガの日,季節,大寒の頃にもふもふになる特徴でメディアやSNSで大変人気があり認定済み,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,寒い日ほど体を温めて元気に一日を始める,二十日正月,https://www.vill.higashishirakawa.gifu.jp/syoukai/gaiyo/archive/gyouji/january/?p=36,玉の輿の日,
 01-21,keep,スイートピーの日,スイートピーの日,季節,花びらの枚数1・2・1の由来が「へえ」となり親しみやすい,宮崎県（ひなたMAFiN）,https://hinatamafin.pref.miyazaki.lg.jp/soshiki/nosanengeika/kako4/121sweetpeasday.html,官公庁,,料理番組の日,,ライバルが手を結ぶ日,
 01-22,replace,ジャンボ機の定期便就航,カレーの日,食べ物,学校給食のカレーに由来し全国的に極めて知名度が高い定番の記念日,全日本カレー工業協同組合,https://www.curry.or.jp/currysday/,制定団体,身近な定番の良さを仕事の工夫にも生かす,ジャンボ機の定期便就航,https://www.boeing.com/commercial/747-8,ジャズの日,
@@ -25,7 +25,7 @@
 01-24,keep,学校給食週間,学校給食週間,食べ物,文部科学省の取り組みとして広く知られ思い出話にもなる,文部科学省,https://www.mext.go.jp/a_menu/sports/syokuiku/1299359.htm,官公庁,,郵便制度施行記念日,,法律扶助の日,
 01-25,replace,日本最低気温の観測記録,中華まんの日,食べ物,最低気温-41.0℃の記録に由来し冬のコンビニ等でも定番の高い知名度,井村屋株式会社,https://www.imuraya.co.jp/news/2023/nr29.html,制定団体,寒い朝こそ温かい一言で周囲を和ませる,ホットケーキの日,https://www.morinaga.co.jp/hotcake/hotcake_day/archive2018/,日本最低気温の観測記録,https://www.data.jma.go.jp/asahikawa/shosai/kisetsu_topics.html
 01-26,keep,文化財防火デー,文化財防火デー,その他,文化庁・消防庁の制定で毎年各地の放水訓練が報道され知名度が高い,消防庁,https://www.fdma.go.jp/publication/ugoki/assets/2001_11_4.pdf,官公庁,,携帯アプリの日,,コラーゲンの日,
-01-27,keep,ホロコースト犠牲者を想起する国際デー,ホロコースト犠牲者を想起する国際デー,その他,国連制定の重要な国際デーで他に一次情報付きの有力候補が少ない,国連総会決議60/7,https://digitallibrary.un.org/record/559922,国連,,求婚の日,,ツナの日,
+01-27,replace,ホロコースト犠牲者を想起する国際デー,国旗制定記念日,できごと,太政官布告で日本の国旗規格が定められた日で国際デーより国内での知名度が高い（挿絵配慮要）,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,基本のルールや目印を確かめてから動く,求婚の日,,ホロコースト犠牲者を想起する国際デー,https://digitallibrary.un.org/record/559922
 01-28,replace,セレンディピティの日,衣類乾燥機の日,語呂合わせ,「衣類(1)ふん(2)わり(8)」の語呂で日本電機工業会制定、より親しみやすい,日本電機工業会,https://www.jema-net.or.jp/,制定団体,手間を減らす道具や手順を一つ取り入れる,データプライバシーの日,https://www.data-privacy-day.jp/,セレンディピティの日,https://serendipity.or.jp/
 01-29,keep,昭和基地開設記念日,昭和基地開設記念日,できごと,日本の南極観測の始まりとしてよく知られ1月14日ともつながる,国立極地研究所,https://nipr-blog.nipr.ac.jp/science-museum/cat-4/129-5d1d.html,官公庁,,タウン情報の日,,人口調査記念日,
 01-30,replace,インドの殉教者の日,3分間電話の日,できごと,海外の記念日より公衆電話3分10円開始の日として日本で知られ話のタネになる,NTT東日本（公衆電話機のうつりかわり）,https://www.ntt-east.co.jp/databook/history-public-phone-1955-1969_1955.html,制定団体,通話や報告は要点をまとめて短く伝える,おからのお菓子の日,https://www.kinenbi.gr.jp/,インドの殉教者の日,https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=197735

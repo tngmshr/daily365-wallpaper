@@ -18,14 +18,14 @@
 11-17,keep,将棋の日,将棋の日,暮らし・趣味,御城将棋の由来で日本将棋連盟制定・広く親しまれるため維持,日本将棋連盟,https://kifulog.shogi.or.jp/seirei/2021/11/post-c87c.html,制定団体,,,,,
 11-18,keep,土木の日,土木の日,語呂合わせ,「土木」を十一と十八に分解する有名な「へえ」の日で社会基盤にも関わるため維持,土木学会,https://www.jsce.or.jp/committee/day/index.html,制定団体,,,,,
 11-19,keep,世界トイレの日,世界トイレの日,水道,水と衛生に関わる国連・WHOの国際デーのため維持,WHO,https://www.who.int/news-room/events/detail/2021/11/19/default-calendar/world-toilet-day-19-november-2021-valuing-toilets,国連,,,,,
-11-20,keep,世界子どもの日,世界子どもの日,その他,UNICEF等が推進する知名度の高い国連国際デーのため維持(ピザの日を次点に),UNICEF,https://www.unicef.org/take-action/campaigns/world-childrens-day,国連,,ピザの日,https://pizzakyogikai.gr.jp/,,
-11-21,keep,世界テレビデー,世界テレビデー,暮らし・趣味,国連総会制定の分かりやすい国際デーのため維持(フライドチキンの日を次点に),インド政府広報局,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192398&lang=2&reg=48,官公庁,,フライドチキンの日,https://www.kfc.co.jp/,,
+11-20,replace,世界子どもの日,ピザの日,食べ物,マルゲリータ王妃の誕生日にちなみピザ協議会制定・日本記念日協会認定で世界子どもの日より親しみやすい,ピザ協議会,https://pizzakyogikai.gr.jp/,制定団体,役割を上手に分け合ってチームで仕上げる,世界子どもの日,https://www.unicef.org/take-action/campaigns/world-childrens-day,ホテルの日,
+11-21,replace,世界テレビデー,フライドチキンの日,食べ物,1970年の日本KFC1号店開店日にちなみ世界テレビデーより知名度・親しみが高い（挿絵配慮要）,日本ケンタッキー・フライド・チキン株式会社,https://www.kfc.co.jp/,制定団体,最初の一歩を大事にして長く続く形を育てる,世界テレビデー,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192398&lang=2&reg=48,任天堂の日,
 11-22,replace,大工さんの日,いい夫婦の日,語呂合わせ,11(いい)22(ふうふ)の語呂合わせで全国的に圧倒的な知名度がある,「いい夫婦の日」をすすめる会,https://fufu1122.com/,制定団体,身近な人へ日頃の感謝を言葉にして伝える,回転寿司記念日,https://mawaru-genrokuzusi.co.jp/,大工さんの日,https://jptca.jp/%E5%A4%A7%E5%B7%A5%E3%81%95%E3%82%93%E3%81%AE%E6%97%A5/
 11-23,keep,勤労感謝の日,勤労感謝の日,祝日・年中行事,国民の祝日のため維持,内閣府,https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html,法令,,,,,
 11-24,replace,世界結合双生児デー,和食の日,食べ物,11(いい)24(にほんしょく)の語呂合わせで和食文化国民会議制定・知名度が高い,和食文化国民会議,https://washokujapan.jp/washoku-no-hi/,制定団体,旬の恵みと丁寧なひと手間を大切にする,世界結合双生児デー,https://digitallibrary.un.org/record/4054007/files/A_RES_78_313-EN.pdf,,
 11-25,keep,ハイビジョンの日,ハイビジョンの日,できごと,走査線1125本にちなむユニークな由来で旧郵政省・NHK制定のため維持,国土交通省四国地方整備局,https://www.skr.mlit.go.jp/yongi/menu/summary/19-2gihou/img/15.pdf,官公庁,,,,,
 11-26,replace,ペンの日,いい風呂の日,暮らし・趣味,11(いい)26(ふろ)の語呂合わせで日本浴用剤工業会制定・冬前の定番日,日本浴用剤工業会,https://www.jbia.org/,制定団体,一日の終わりにしっかり温まり疲れを癒やす,ペンの日,https://japanpen.or.jp/about-list/shoushi/,,
 11-27,keep,ノーベル賞制定記念日,ノーベル賞制定記念日,できごと,1895年ノーベルの遺言にちなむ世界的に有名な歴史トピックのため維持,三鷹市議会会議録,https://www.city.mitaka.lg.jp/c_shimin_kaigiroku/060/attached/attach_60612_1.pdf,官公庁,,,,,
-11-28,keep,税関記念日,税関記念日,できごと,1872年の税関名称統一にちなむ公的な記念日のため維持,東京税関,https://www.customs.go.jp/tokyo/tuu/index.htm,官公庁,,,,,
+11-28,replace,税関記念日,フランスパンの日,食べ物,「いい(11)フ(2)ランスパ(8)ン」の語呂で日本フランスパン友の会制定・認定、税関記念日より親しみやすい,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,外は丁寧に整えつつ中身の質をしっかり磨く,税関記念日,https://www.customs.go.jp/tokyo/tuu/index.htm,太平洋記念日,
 11-29,replace,国際ジャガーの日,いい肉の日,食べ物,11(いい)29(にく)の語呂合わせで日本記念日協会認定・知名度抜群,より良き宮崎牛づくり対策協議会,https://www.miyazakigyu.jp/,制定団体,しっかり英気を養い年末の忙しさに備える,国際ジャガーの日,https://www.unep.org/news-and-stories/story/maximum-protection-across-borders-emblematic-jaguar,,
 11-30,replace,人生会議の日,絵本の日,暮らし・趣味,1985年『絵本論』発行にちなみ日本記念日協会認定・温かく親しみやすい,絵本と図鑑の親子ライブラリー,https://bibliokids.jp/ehonnohi/,制定団体,わかりやすい絵や言葉で相手に伝える工夫をする,本みりんの日,https://www.kinenbi.gr.jp/,人生会議の日,https://www.mhlw.go.jp/stf/shingi2/0000212218_00006.html
