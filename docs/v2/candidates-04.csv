@@ -1,4 +1,4 @@
-﻿﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
+﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
 04-01,replace,国の会計年度初日,エイプリルフール,祝日・年中行事,世界中で親しまれる4月1日の定番行事で国の会計年度初日より一般の知名度・親しみが圧倒的に高い,国立国会図書館 レファレンス協同データベース,https://crd.ndl.go.jp/,官公庁,肩の力を抜いて遊び心と発想を広げてみる,国の会計年度初日,https://laws.e-gov.go.jp/law/322AC0000000034,トレーニングの日,
 04-02,keep,世界自閉症啓発デー,世界自閉症啓発デー,その他,毎年青いライトアップ等で広く報道される有名な国際デーで他に明らかに上位の記念日がない,国連広報センター,https://www.unic.or.jp/activities/international_observances/days/,国連,,国際子どもの本の日,,週刊誌の日,
 04-03,keep,シーサーの日,シーサーの日,語呂合わせ,「シー(4)サー(3)」の語呂で那覇市も発信し沖縄文化として親しみやすい,那覇市,https://www.city.naha.okinawa.jp/admin/pr/1011694/1011460.html,官公庁,,いんげん豆の日,,日本橋開通記念日,
@@ -13,13 +13,13 @@
 04-12,keep,世界宇宙飛行の日,世界宇宙飛行の日,できごと,ガガーリンの有人宇宙飛行成功は知名度が高く夢がある,国連広報センター,https://www.unic.or.jp/news_press/world_and_un/?y=2014,国連,,パンの記念日,,東京大学創立記念日,
 04-13,keep,浄水器の日,浄水器の日,水道,水道・水質に関わる記念日でありv2方針で残す対象,一般社団法人浄水器協会,https://www.atpress.ne.jp/news/14478,制定団体,,喫茶店の日,,決闘の日,
 04-14,keep,椅子の日,椅子の日,暮らし・趣味,「よ(4)いい(1)す(4)」の語呂で北海道東川町制定、暮らしになじむ,北海道東川町,https://higashikawa-town.jp/portal/rashisa/panel/109,官公庁,,オレンジデー,,タイタニック号の日,
-04-15,replace,世界芸術の日,東京ディズニーランド開園記念日,できごと,1983年開園の国民的テーマパーク記念日で世界芸術の日より圧倒的に知名度が高い（挿絵配慮要）,株式会社オリエンタルランド,https://www.olc.co.jp/ja/company/facility/history/,制定団体,相手が喜ぶ細かな気配りを一つ添えてみる,からあげクン誕生日,https://www.kinenbi.gr.jp/,世界芸術の日,https://www.unesco.org/en/days/world-art?hub=66582
+04-15,replace,世界芸術の日,東京ディズニーランド開園記念日,できごと,1983年開園の国民的テーマパーク記念日で世界芸術の日より圧倒的に知名度が高い（挿絵配慮要）,株式会社オリエンタルランド,https://www.olc.co.jp/ja/company/history/history03.html,制定団体,相手が喜ぶ細かな気配りを一つ添えてみる,からあげクン誕生日,https://www.kinenbi.gr.jp/,世界芸術の日,https://www.unesco.org/en/days/world-art?hub=66582
 04-16,replace,世界ボイスデー,ボーイズ・ビー・アンビシャス・デー,できごと,知名度の低い国際デーよりクラーク博士の名言の日が日本で広く知られ新生活にも合う,北海道大学,https://www.hokudai.ac.jp/,制定団体,大きな志を胸に目の前の学びを積み上げる,チャップリンデー,,世界ボイスデー,https://worldvoiceday.org/archive/
 04-17,keep,恐竜の日,恐竜の日,できごと,世代を問わず人気が高く「へえ」となる発掘の由来も面白い,唐津市近代図書館,https://www.city.karatsu.lg.jp/site/library/2210.html,官公庁,,なすび記念日,,ハローワークの日,
 04-18,keep,発明の日,発明の日,できごと,専売特許条例公布に由来する国の記念日で知名度が高い,INPIT知財総合支援窓口,https://chizai-portal.inpit.go.jp/madoguchi/aichi/news/post_62.html,官公庁,,よい歯の日,,ガーベラ記念日,
 04-19,keep,地図の日,地図の日,できごと,伊能忠敬の測量出発日として広く知られ話のタネになる,国土地理院,https://www.gsi.go.jp/common/000236440.pdf,官公庁,,飼育の日,,乗馬許可の日,
 04-20,replace,中国語デー,郵政記念日,できごと,外国語の国際デーより1871年日本の近代郵便開始の日が親しみやすく知名度が高い,日本郵政株式会社,https://www.japanpost.jp/,制定団体,遠くの相手にも届く丁寧な連絡を心がける,ジャムの日,,女子大の日,
-04-21,replace,創造性とイノベーションの世界デー,民放の日,できごと,硬い国際デーより1951年民間放送の始まりを記念する民放の日が日本で親しみやすい,一般社団法人日本民間放送連盟,https://www.j-ba.or.jp/,制定団体,受け手の目線に立って分かりやすく伝える,創造性とイノベーションの世界デー,https://www.unic.or.jp/activities/international_observances/days/,川根茶の日,
+04-21,replace,創造性とイノベーションの世界デー,民放の日,できごと,硬い国際デーより1951年民間放送の始まりを記念する民放の日が日本で親しみやすい,朝日放送テレビ,https://asahi.co.jp/info/minpo/,放送局,受け手の目線に立って分かりやすく伝える,創造性とイノベーションの世界デー,https://www.unic.or.jp/activities/international_observances/days/,川根茶の日,
 04-22,keep,国際母なる地球デー,国際母なる地球デー,季節,アースデイとして世界中で広く知られ環境への関心とも合う,国連総会決議63/278,https://digitallibrary.un.org/record/652438/files/A_RES_63_278-EN.pdf,国連,,よい夫婦の日,,清掃デー,
 04-23,keep,世界図書・著作権デー,世界図書・著作権デー,暮らし・趣味,読書と本の記念日としてUNESCO・国内の子ども読書の日とも重なり知名度が高い,UNESCO,https://www.unesco.org/en/days/world-book-and-copyright?hub=66744,国連,,子ども読書の日,,サン・ジョルディの日,
 04-24,replace,世界予防接種週間,植物学の日,季節,牧野富太郎の誕生日として近年の人気・知名度が高く草木が芽吹く春にぴったり,高知県立牧野植物園,https://www.makino.or.jp/,制定団体,足元の小さな変化を丁寧に観察してみる,世界予防接種週間,https://www.who.int/campaigns/world-immunization-week/,しぶしの日,

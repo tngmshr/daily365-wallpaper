@@ -1,4 +1,4 @@
-﻿﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
+﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
 05-01,keep,日本赤十字社創立記念日,日本赤十字社創立記念日,その他,赤十字運動月間の始まりとして知名度が高く信頼感がある,日本赤十字社,https://www.jrc.or.jp/chapter/tochigi/about/pdf/20220627-92fffaaf0f5d91e33ba58a07f715777eccce59dc.pdf,制定団体,,スズランの日,,扇の日,
 05-02,replace,世界マグロデー,えんぴつ記念日,できごと,1887年の眞崎鉛筆製造所創立に由来し身近な文具の歴史として世界マグロデーより親しみやすい,三菱鉛筆株式会社,https://www.mpuni.co.jp/,制定団体,考えを紙に書き出して頭の中を整理する,郵便貯金の日,,世界マグロデー,https://documents.un.org/doc/undoc/ltd/n16/406/88/pdf/n1640688.pdf?OpenElement=
 05-03,replace,博多どんたく,憲法記念日,祝日・年中行事,国民の祝日でありGW中盤の代表日として最上位の知名度（次点の博多どんたくも有力）,内閣府「国民の祝日について」,https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html,法令,決まりや原則の背景にある意味を確かめる,博多どんたく,https://www.city.fukuoka.lg.jp/shicho/koho/shisei/shisei/r07000501.html,ゴミの日,
@@ -15,15 +15,15 @@
 05-14,keep,けん玉の日,けん玉の日,暮らし・趣味,実用新案登録の由来が面白く世代を問わず親しみやすい,一般社団法人グローバルけん玉ネットワーク,https://www.gloken.net/jp/blog/201702061701/,制定団体,,温度計の日,,マーマレードの日,
 05-15,replace,国際家族デー,Jリーグの日,暮らし・趣味,1993年のJリーグ開幕記念日として日本で広く知られ話題性が高い,日本プロサッカーリーグ（Jリーグ）,https://www.jleague.jp/,制定団体,チームで声を掛け合い連携の質を高めていく,国際家族デー,https://www.un.org/en/observances/international-day-of-families,ヨーグルトの日,
 05-16,replace,光の国際デー,旅の日,暮らし・趣味,松尾芭蕉『おくのほそ道』出発日にちなみ日本旅のペンクラブが制定、親しみやすい,日本旅のペンクラブ,https://tabipen.jp/,制定団体,いつもの道筋から少し離れて新しい発見を探す,光の国際デー,https://www.unesco.org/en/days/light?hub=66491,江戸切子の日,
-05-17,replace,世界情報社会・電気通信日,お茶漬けの日,食べ物,名称の硬い国際デーより永谷宗七郎に由来する永谷園の記念日が身近で話のタネになる,株式会社永谷園,https://www.nagatanien.co.jp/brand/ochaduke/day/tit_01.html,制定団体,忙しい日ほど簡単な整え方でペースを保つ,高血圧の日,https://www.jpnsh.jp/,パック旅行の日,
+05-17,replace,世界情報社会・電気通信日,お茶漬けの日,食べ物,名称の硬い国際デーより永谷宗七郎に由来する永谷園の記念日が身近で話のタネになる,株式会社永谷園,https://www.nagatanien.co.jp/brand/ochaduke/day.html,制定団体,忙しい日ほど簡単な整え方でペースを保つ,高血圧の日,https://www.jpnsh.jp/,パック旅行の日,
 05-18,keep,国際博物館の日,国際博物館の日,暮らし・趣味,毎年各地の博物館で無料開放などの催しがあり一般にも親しまれ他に明らかに上位の記念日がない,UNESCO（ICOM）,https://www.unesco.org/en/articles/celebrating-museums-around-world,制定団体,,ことばの日,https://www.kinenbi.gr.jp/,ファイバーの日,
-05-19,replace,セメントの日,ボクシングの日,暮らし・趣味,1952年白井義男が日本初の世界王者となった日で一般知名度が高い,日本プロボクシング協会,https://jpbox.jp/,制定団体,基本の構えとリズムを崩さずに取り組む,セメントの日,https://library.city.sanyo-onoda.lg.jp/newbook/docs/639e34f4f30c146fb603616b4d6ea5a179b80940.pdf,シュークリームの日,
+05-19,replace,セメントの日,ボクシングの日,暮らし・趣味,1952年白井義男が日本初の世界王者となった日で一般知名度が高い,東日本ボクシング協会,https://www.jpbox.jp/posts/53772351/,制定団体,基本の構えとリズムを崩さずに取り組む,セメントの日,https://library.city.sanyo-onoda.lg.jp/newbook/docs/639e34f4f30c146fb603616b4d6ea5a179b80940.pdf,シュークリームの日,
 05-20,keep,世界ミツバチの日,世界ミツバチの日,季節,国連・FAO制定で花とミツバチの季節感があり親しみやすい,国連食糧農業機関（FAO）,https://www.fao.org/world-bee-day/en,国連,,成田空港開港記念日,,ローマ字の日,
 05-21,replace,世界文化多様性デー,小学校開校の日,できごと,硬い国際デーより1869年京都に日本初の小学校が誕生した歴史が「へえ」となる,京都市（日本最初小学校柳池校）,https://www2.city.kyoto.lg.jp/somu/rekishi/fm/ishibumi/html/na109.html,官公庁,基本に立ち返り分かりやすく伝える工夫をする,世界文化多様性デー,https://www.unesco.org/en/days/cultural-diversity-dialogue-development?hub=66582,リンドバーグ翼の日,
 05-22,replace,国際生物多様性の日,東京スカイツリー開業記念日,できごと,2012年に高さ634mの東京スカイツリーが開業した日で国際生物多様性の日より広く親しまれる,東京スカイツリー公式,https://www.tokyo-skytree.jp/,制定団体,高い視点から全体の見通しを確かめてみる,サイクリングの日,,国際生物多様性の日,https://www.unesco.org/en/days/biological-diversity
 05-23,replace,世界カメの日,ラブレターの日,語呂合わせ,「こ(5)いぶ(2)み(3)」の語呂と映画公開日にちなみ松竹制定・日本記念日協会認定で知名度が高い,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,感謝や労いの言葉を丁寧な文章で届ける,キスの日,,世界カメの日,https://worldturtleday.org/about/
 05-24,replace,国際マルコールの日,菌活の日,食べ物,知名度の極めて低い国際デーよりきのこ等で食生活を整える記念日が身近,ホクト株式会社,https://www.hokto-kinoko.co.jp/kinkatsunohi2026/,制定団体,毎日の食事と体調管理を少し意識してみる,ゴルフ場記念日,,伊達巻の日,
-05-25,replace,世界甲状腺デー,広辞苑記念日,できごと,専門的な医療デーより1955年『広辞苑』初版発行の日が広く知られ親しみやすい,岩波書店,https://www.iwanami.co.jp/kojien/,制定団体,曖昧な言葉は一度調べて正確に使い分ける,食堂車の日,,タップダンスの日,
+05-25,replace,世界甲状腺デー,広辞苑記念日,できごと,専門的な医療デーより1955年『広辞苑』初版発行の日が広く知られ親しみやすい,岩波書店,https://kojien.iwanami.co.jp/70th/,制定団体,曖昧な言葉は一度調べて正確に使い分ける,食堂車の日,,タップダンスの日,
 05-26,keep,東名高速道路全通記念日,東名高速道路全通記念日,できごと,日本の大動脈が全線開通した日として一般の知名度が高い,国土交通省,https://www.mlit.go.jp/page/kanbo01_hy_010885.html,官公庁,,ラッキーゾーンの日,,ル・マン24時間レースの日,
 05-27,replace,世界救急医療デー,百人一首の日,できごと,欧州の医療デーより藤原定家が小倉百人一首を完成させた日が日本で圧倒的に有名,嵯峨嵐山文華館,https://samac.jp/,制定団体,短い言葉に思いを込めて丁寧に届けてみる,ドラゴンクエストの日,https://www.kinenbi.gr.jp/,小松菜の日,https://www.city.sakai.lg.jp/
 05-28,replace,世界月経デー,ゴルフ記念日,暮らし・趣味,1927年日本オープンゴルフ第1回開催にちなみミズノが制定、スポーツの話題として親しみやすい,ミズノ株式会社,https://jpn.mizuno.com/,制定団体,狙いを定めて一打ずつ落ち着いて進める,花火の日,,世界月経デー,https://www.wash-united.org/

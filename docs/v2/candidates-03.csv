@@ -1,10 +1,10 @@
-﻿﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
+﻿date,decision,current_title,new_title,category,reason,source_label,source_url,source_type,hitokoto,alt1,alt1_source_url,alt2,alt2_source_url
 03-01,replace,世界海草デー,マヨネーズの日,食べ物,1925年3月の国産発売にちなみキユーピーが制定、一般に親しみやすい,キユーピー株式会社,https://www.kewpie.co.jp/mayonnaise/mayonnaise_day/,制定団体,いつもの手順に小さな工夫を加えてみる,デコポンの日,https://www.nichienren.or.jp/,世界海草デー,https://indonesia.un.org/en/261632-world-seagrass-day-1-march
 03-02,replace,全米読書の日,ミニの日,語呂合わせ,米国の行事より「ミ(3)ニ(2)」の語呂で小さなものを楽しむ日が親しみやすい,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,大きな課題も小さな一歩に分けて進める,春のサニーレタスの日,https://www.kinenbi.gr.jp/,全米読書の日,https://www.nea.org/resource-library/read-across-america-frequently-asked-questions
 03-03,keep,桃の節句,桃の節句,祝日・年中行事,五節句の一つ・ひな祭りとして全国的に極めて高い知名度,農林水産省,https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2302/spe14_03.html,官公庁,,耳の日,,金魚の日,
 03-04,replace,世界工学デー,バウムクーヘンの日,食べ物,1919年広島で日本初のバウムクーヘンが焼かれた史実で「へえ」があり知名度が高い,ユーハイム,https://www.juchheim.co.jp/,制定団体,日々の小さな努力を一層ずつ積み重ねる,ミシンの日,,世界工学デー,https://www.unesco.org/en/articles/world-engineering-day-sustainable-development-2026?hub=66672
 03-05,keep,サンゴの日,サンゴの日,語呂合わせ,「さん(3)ご(5)」の語呂と3月の誕生石でWWFジャパン制定、広く知られ他に上位候補がない,WWFジャパン,https://www.wwf.or.jp/activities/eventreport/1797.html,制定団体,,スチュワーデスの日,,安藤百福の日,
-03-06,replace,世界リンパ浮腫デー,世界一周記念日,できごと,1967年JAL世界一周西回り路線開始の日で一般にも夢があり話のタネになる,日本航空（JAL）,https://www.jal.com/ja/,制定団体,広い視野を持って自分の仕事の役割を見る,36（サブロク）の日,https://www.jtuc-rengo.or.jp/kurashinosokoage/action36/,スポーツ新聞の日,
+03-06,replace,世界リンパ浮腫デー,世界一周記念日,できごと,1967年JAL世界一周西回り路線開始の日で一般にも夢があり話のタネになる,国土交通省（昭和42年運輸白書）,https://www.mlit.go.jp/hakusyo/transport/shouwa42/ind110201/003.html,官公庁,広い視野を持って自分の仕事の役割を見る,36（サブロク）の日,https://www.jtuc-rengo.or.jp/kurashinosokoage/action36/,スポーツ新聞の日,
 03-07,replace,消防記念日,サウナの日,語呂合わせ,「サ(3)ウナ(7)」の語呂で日本サウナ・スパ協会が制定、近年の人気と知名度が抜群,日本サウナ・スパ協会,https://sauna.or.jp/,制定団体,仕事の合間に深呼吸して心身をととのえる,消防記念日,https://www.fdma.go.jp/publication/hakusho/r7/chapter4/para1/69281.html,メンチカツの日,
 03-08,keep,ミモザの日,ミモザの日,季節,国際女性デーと黄色いミモザの花として近年日本でも広く親しまれている,内閣府男女共同参画局,https://www.gender.go.jp/international/int_un_kaigi/int_iwd/,官公庁,,みつばちの日,,さばの日,
 03-09,replace,試薬の日,ありがとうの日（サンキューの日）,語呂合わせ,専門的な試薬の日より「3(サン)9(キュー)」で感謝を伝える日が広く知られる,日本記念日協会,https://www.kinenbi.gr.jp/,記念日協会,小さな助けにも「ありがとう」を言葉にする,雑穀の日,https://www.zakkoku.jp/,試薬の日,https://www.j-shiyaku.or.jp/
@@ -12,9 +12,9 @@
 03-11,keep,世界配管デー,世界配管デー,水道,水道・配管に関わる日でありv2方針で残す対象,世界配管協議会（WPC）,https://www.worldplumbing.org/,制定団体,,パンダ発見の日,,いのちの日,
 03-12,replace,中国植樹節,サイフの日,語呂合わせ,海外の行事より「サ(3)イ(1)フ(2)」の語呂で暮らしに身近なサイフの日が親しみやすい,日本バッグ協会,https://jbo.or.jp/campaign/saifunohi/,制定団体,身の回りの道具を整理して無駄を見直す,モスの日,https://www.mos.jp/common/omoi/community/mosday/,スイーツの日,
 03-13,keep,青函トンネル開業日,青函トンネル開業日,できごと,本州と北海道を結ぶ大工事の開業日として広く知られ話のタネになる,JR北海道,https://www.jrhokkaido.co.jp/network/seikan/01.html,制定団体,,サンドイッチデー,,新選組の日,
-03-14,replace,数学の日,ホワイトデー,祝日・年中行事,バレンタインのお返しとして国民的行事になっており圧倒的な知名度がある,全国飴菓子工業協同組合,http://www.candy.or.jp/,制定団体,受けた親切を自分なりの形で周囲へ返す,数学の日（円周率の日）,https://www.su-gaku.net/press_release/20210120-10798/,キャンディーの日,
-03-15,replace,世界消費者権利デー,靴の記念日,暮らし・趣味,1870年日本初の西洋靴工場開設に由来し身近な持ち物の歴史として話のタネになる,長崎県（おらしょ通信）,https://www.pref.nagasaki.jp/region/orasyo/352932/,官公庁,足元や基本を整えて軽やかに一歩を踏み出す,オリーブの日,https://www.town.shodoshima.lg.jp/gyousei/kikaku/olive/1269.html,世界消費者権利デー,https://www.caa.go.jp/about_us/minister/kikawada_message_003
-03-16,replace,インド国家予防接種の日,国立公園指定記念日,季節,海外の記念日より1934年日本初の国立公園指定の日が日本の自然になじむ,環境省,https://www.env.go.jp/park/common/intro/history.html,官公庁,身近な自然や地域の良さに目を向けてみる,財務の日,,十六団子の日,
+03-14,replace,数学の日,ホワイトデー,祝日・年中行事,バレンタインのお返しとして国民的行事になっており圧倒的な知名度がある,全国飴菓子工業協同組合,https://www.candy.or.jp/,制定団体,受けた親切を自分なりの形で周囲へ返す,数学の日（円周率の日）,https://www.su-gaku.net/press_release/20210120-10798/,キャンディーの日,
+03-15,replace,世界消費者権利デー,靴の記念日,暮らし・趣味,1870年日本初の西洋靴工場開設に由来し身近な持ち物の歴史として話のタネになる,日本皮革産業連合会（JLIA）,https://www.jlia.or.jp/enjoy/blog/cat73/20260304,制定団体,足元や基本を整えて軽やかに一歩を踏み出す,オリーブの日,https://www.town.shodoshima.lg.jp/gyousei/kikaku/olive/1269.html,世界消費者権利デー,https://www.caa.go.jp/about_us/minister/kikawada_message_003
+03-16,replace,インド国家予防接種の日,国立公園指定記念日,季節,海外の記念日より1934年日本初の国立公園指定の日が日本の自然になじむ,環境省,https://www.env.go.jp/park/about/history.html,官公庁,身近な自然や地域の良さに目を向けてみる,財務の日,,十六団子の日,
 03-17,keep,セント・パトリックス・デー,セント・パトリックス・デー,祝日・年中行事,緑色の衣装や東京のパレードなど日本でも広く知られる春の行事,アイルランド政府,https://www.ireland.ie/en/st-patricks-day-2026/everything-you-need-to-know-about-st-patricks-day/,官公庁,,漫画週刊誌の日,,みんなで考えるSDGsの日,
 03-18,keep,点字ブロックの日,点字ブロックの日,できごと,岡山発祥の世界的発明として知名度が高く社会にも意義深い,岡山市,https://www.city.okayama.jp/shisei/cmsfiles/contents/0000079/79684/20260311_5_tenjiblocks.pdf,官公庁,,睡眠の日（春）,,明治村開村記念日,
 03-19,replace,国際デジタル学習デー,ミュージックの日,語呂合わせ,知名度の低い国際デーより「ミュー(3)ジッ(1)ク(9)」の語呂で親しみやすい,日本音楽家ユニオン,https://www.muj.or.jp/,制定団体,好きなリズムや工夫で仕事にメリハリをつける,カメラ発明記念日,,国際デジタル学習デー,https://www.unesco.org/en/articles/international-day-digital-learning-2025-closing-gaps-technology

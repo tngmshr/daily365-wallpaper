@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>daily365 記念日の選び直し</title>
+<meta name="claude:search" content="日めくり壁紙アプリの1年分366日の記念日候補を、今の内容と新しい案、別案2つと並べて見比べ、日ごとにどれを採るか選ぶ確認表。月ごとのタブ、絞り込み、出典リンク、選んだ結果をまとめてコピーするボタンがある。白地に赤い日付の日めくり風の見た目。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14110f);--ink:light-dark(#1b1714,#f1ece6);--mut:light-dark(#6b625b,#a99f96);--red:light-dark(#c8241b,#ff6b5e);--blue:light-dark(#2d5f86,#8fbbe0);--pan:light-dark(#f6f1ea,#211c18);--line:light-dark(#e4dcd2,#3a322c);--gold:light-dark(#9a6a00,#e8b84a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+header{background:var(--red);color:#fff;padding:28px 16px 22px}
+header div,main,nav .in{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(30px,5vw,46px)/1.1 "Noto Serif JP",serif;margin:0 0 10px}
+header p{margin:0;max-width:62ch;opacity:.95}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:15px}
+.stats b{font:700 26px/1 "Noto Serif JP",serif;margin-right:4px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{padding:10px 16px;display:flex;flex-direction:column;gap:8px}
+.months{display:flex;gap:4px;overflow-x:auto;padding-bottom:2px}
+.months button{flex:none;min-width:44px;min-height:40px;border:1px solid var(--line);background:var(--pan);color:var(--ink);border-radius:6px;font:500 15px "Noto Sans JP";cursor:pointer}
+.months button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:15px}
+.filters label{display:flex;gap:6px;align-items:center;min-height:40px;cursor:pointer}
+.filters input[type=search]{font:16px "Noto Sans JP";padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:14em}
+.filters input[type=checkbox]{width:20px;height:20px;accent-color:var(--red)}
+.copy{margin-left:auto;min-height:44px;padding:0 16px;border:0;border-radius:6px;background:var(--red);color:#fff;font:700 15px "Noto Sans JP";cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+main{padding:12px 16px 60px}
+.note{color:var(--mut);font-size:14px;margin:6px 0 14px}
+article{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.dt{font:700 30px/1 "Noto Serif JP",serif;color:var(--red)}
+.dt small{display:block;font:500 13px "Noto Sans JP";color:var(--mut);margin-top:6px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px}
+.opt{border:2px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--bg);cursor:pointer;text-align:left;color:var(--ink);font:inherit;display:block;width:100%}
+.opt:hover{border-color:var(--mut)}
+.opt[aria-pressed=true]{border-color:var(--red);background:var(--pan)}
+.opt .lb{font-size:13px;color:var(--mut);display:flex;justify-content:space-between;gap:8px}
+.opt[aria-pressed=true] .lb::after{content:"採用";color:var(--red);font-weight:700}
+.opt h3{font:700 19px/1.35 "Noto Serif JP",serif;margin:4px 0}
+.opt p{margin:4px 0 0;font-size:14.5px}
+.opt .tip{color:var(--blue)}
+.small{display:flex;flex-wrap:wrap;gap:8px}
+.small .opt{width:auto;flex:1 1 200px;padding:8px 12px}
+.small .opt h3{font-size:16px;margin:2px 0 0}
+.meta{font-size:14px;color:var(--mut);margin-top:8px}
+.meta a{word-break:break-all}
+.flag{display:inline-block;font:700 12px/1 "Noto Sans JP";padding:4px 7px;border-radius:4px;margin:0 6px 4px 0;color:#fff;background:var(--gold)}
+.flag.ng{background:var(--red)}
+.empty{padding:40px 0;color:var(--mut)}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;display:none}
+#out{width:100%;min-height:8em;font:14px monospace;margin-top:10px;display:none}
+@media(max-width:600px){article{grid-template-columns:1fr}.dt{display:flex;gap:10px;align-items:baseline}.dt small{margin:0}.copy{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<header><div>
+<h1>1年目の記念日、366日の選び直し</h1>
+<p>日ごとに「今のまま・新案・別案」のどれを採るかを押して選び、最後に「選んだ結果をコピー」を押してチャットに貼ってください。新案に入れ替える日はあらかじめ新案を、残す日は今のままを選んであります。</p>
+<div class="stats" id="stats"></div>
+</div></header>
+<nav><div class="in">
+<div class="months" id="months" role="group" aria-label="月"></div>
+<div class="filters">
+<label><input type="checkbox" id="fRep"> 入れ替え案だけ</label>
+<label><input type="checkbox" id="fFlag"> 印のある日だけ</label>
+<label><input type="checkbox" id="fChg"> 初期値から変えた日だけ</label>
+<input type="search" id="q" placeholder="名前で探す" aria-label="名前で探す">
+<button class="copy" id="copy">選んだ結果をコピー</button>
+</div>
+</div></nav>
+<main>
+<p class="note" id="note">読み込み中…</p>
+<div id="list"></div>
+<textarea id="out" readonly aria-label="コピー用の結果"></textarea>
+</main>
+<div id="toast" role="status"></div>
+<script>
+{
+const KEY='d365-v2-pick';
+let data=[],pick={},month='01';
+try{pick=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){pick={}}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const def=r=>r.dec==='replace'?'new':'cur';
+const get=r=>pick[r.d]||def(r);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(pick))}catch(e){}};
+const $=id=>document.getElementById(id);
+const link=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t||u)}</a>`:'';
+function stats(){
+  const rep=data.filter(r=>r.dec==='replace').length,fl=data.filter(r=>r.fl.length).length,ch=data.filter(r=>pick[r.d]&&pick[r.d]!==def(r)).length;
+  $('stats').innerHTML=`<span><b>${data.length}</b>日</span><span><b>${rep}</b>入れ替え案</span><span><b>${fl}</b>印あり</span><span><b>${ch}</b>初期値から変更</span>`;
+}
+function card(r){
+  const p=get(r),same=r.ct===r.nt;
+  const fl=r.fl.map(f=>`<span class="flag${f==='出典要確認'?' ng':''}">${esc(f)}</span>`).join('');
+  const st=r.dec==='replace'&&r.st!=null&&r.st!==200?`（確認時: ${esc(r.st)}）`:'';
+  const cur=`<button class="opt" data-d="${r.d}" data-v="cur" aria-pressed="${p==='cur'}"><span class="lb">今のまま</span><h3>${esc(r.ct)}</h3><p>${esc(r.cs)}</p><p class="tip">ひとこと: ${esc(r.cw)}</p></button>`;
+  const nw=same?'':`<button class="opt" data-d="${r.d}" data-v="new" aria-pressed="${p==='new'}"><span class="lb">新案・${esc(r.cat)}</span><h3>${esc(r.nt)}</h3><p>${esc(r.why)}</p>${r.hk?`<p class="tip">ひとこと案: ${esc(r.hk)}</p>`:''}</button>`;
+  const alt=(k,t,u)=>t?`<button class="opt" data-d="${r.d}" data-v="${k}" aria-pressed="${p===k}"><span class="lb">${k==='a1'?'別案1':'別案2'}</span><h3>${esc(t)}</h3></button>`:'';
+  const hold=`<button class="opt" data-d="${r.d}" data-v="hold" aria-pressed="${p==='hold'}"><span class="lb">保留</span><h3>あとで決める</h3></button>`;
+  const [m,d]=r.d.split('-');
+  return `<article id="d${r.d}"><div class="dt">${+m}/${+d}<small>${r.dec==='replace'?'入れ替え案':'今のまま案'}</small></div><div>${fl}<div class="cmp">${cur}${nw}</div><div class="small" style="margin-top:10px">${alt('a1',r.a1,r.a1u)}${alt('a2',r.a2,r.a2u)}${hold}</div><div class="meta">出典: ${link(r.su,r.sl)} ${esc(r.sty)}${st}${r.a1u?` ／ 別案1: ${link(r.a1u,'出典')}`:''}${r.a2u?` ／ 別案2: ${link(r.a2u,'出典')}`:''}</div></div></article>`;
+}
+function render(){
+  const q=$('q').value.trim(),rep=$('fRep').checked,fl=$('fFlag').checked,ch=$('fChg').checked;
+  const rows=data.filter(r=>(q?[r.ct,r.nt,r.a1,r.a2].some(t=>t&&t.includes(q)):r.d.startsWith(month+'-'))&&(!rep||r.dec==='replace')&&(!fl||r.fl.length)&&(!ch||(pick[r.d]&&pick[r.d]!==def(r))));
+  $('note').textContent=q?`「${q}」で探した結果 ${rows.length}日（全月）`:`${+month}月 ${rows.length}日を表示`;
+  $('list').innerHTML=rows.length?rows.map(card).join(''):'<p class="empty">当てはまる日がありません。</p>';
+  document.querySelectorAll('#months button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===month));
+  stats();
+}
+$('months').innerHTML=Array.from({length:12},(_,i)=>{const m=String(i+1).padStart(2,'0');return `<button data-m="${m}">${i+1}月</button>`}).join('');
+$('months').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;month=b.dataset.m;$('q').value='';render();scrollTo({top:0})});
+['fRep','fFlag','fChg'].forEach(id=>$(id).addEventListener('change',render));
+$('q').addEventListener('input',render);
+$('list').addEventListener('click',e=>{
+  const b=e.target.closest('.opt');if(!b)return;
+  const r=data.find(x=>x.d===b.dataset.d);
+  if(b.dataset.v===def(r))delete pick[r.d];else pick[r.d]=b.dataset.v;
+  save();
+  b.closest('article').querySelectorAll('.opt').forEach(o=>o.setAttribute('aria-pressed',o.dataset.v===get(r)));
+  stats();
+});
+const NAME={cur:'今のまま',new:'新案',a1:'別案1',a2:'別案2',hold:'保留'};
+$('copy').addEventListener('click',async()=>{
+  const ch=data.filter(r=>pick[r.d]&&pick[r.d]!==def(r));
+  const title=(r,v)=>({cur:r.ct,new:r.nt,a1:r.a1,a2:r.a2,hold:'保留'})[v];
+  const txt=`daily365 選び直し: 初期値から変えた日 ${ch.length}日（ほかは初期値のまま）\n`+ch.map(r=>`${r.d} ${NAME[pick[r.d]]}: ${title(r,pick[r.d])}`).join('\n');
+  const o=$('out');o.value=txt;o.style.display='block';
+  try{await navigator.clipboard.writeText(txt);toast('コピーしました。チャットに貼ってください')}catch(e){o.select();toast('下の欄を選んでコピーしてください')}
+});
+function toast(t){const el=$('toast');el.textContent=t;el.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>el.style.display='none',2600)}
+fetch('data.json').then(r=>r.json()).then(j=>{data=j;render()}).catch(()=>{$('note').textContent='データを読み込めませんでした。'});
+}
+</script>
+</body>
+</html>
